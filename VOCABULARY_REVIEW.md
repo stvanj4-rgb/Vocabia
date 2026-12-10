@@ -1,7 +1,7 @@
 # Jazyková kontrola slovní zásoby Vocabia
 
 ## Rozsah této verze
-- 157 jedinečných záznamů na úrovni převážně A1.
+- 160 jedinečných záznamů na úrovni převážně A1.
 - Každý záznam má španělský výraz, český význam, slovní druh nebo gramatickou poznámku a kontextovou větu s českým překladem.
 - U podstatných jmen je tam, kde je to vhodné, uveden rod a množné číslo.
 - U přídavných jmen jsou uvedeny tvary pro rod a číslo, pokud se mění.
@@ -9,6 +9,7 @@
 - Duplicitní hesla byla odstraněna.
 
 ## Jazyková pravidla použitá při kontrole
+- Výslovné výjimky *el mapa*, *la mano* a *la foto* připomínají, že samotná koncovka podstatného jména rod neurčuje.
 - Podstatná jména se učí společně se členem; koncovky -o a -a jsou pouze vodítka, ne absolutní pravidla.
 - Členy a přídavná jména se shodují v rodě a čísle.
 - Množné číslo obvykle tvoří -s po samohlásce a -es po souhlásce; slova na -z mění z na c před -es.
