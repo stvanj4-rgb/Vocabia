@@ -1967,6 +1967,90 @@ const words=[
     "translation": "Chci rezervovat pokoj."
   }
 
+,
+
+  {
+    "es": "el aceite",
+    "cs": "olej",
+    "type": "podstatné jméno · mužský rod · množné číslo: los aceites",
+    "example": "Añade un poco de aceite a la ensalada.",
+    "translation": "Přidej do salátu trochu oleje.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "la sal",
+    "cs": "sůl",
+    "type": "podstatné jméno · ženský rod",
+    "example": "La sopa necesita un poco de sal.",
+    "translation": "Polévka potřebuje trochu soli.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "el azúcar",
+    "cs": "cukr",
+    "type": "podstatné jméno · mužský rod; užívá se také ženský rod",
+    "example": "No pongo azúcar en el café.",
+    "translation": "Do kávy nedávám cukr.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "la sopa",
+    "cs": "polévka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las sopas",
+    "example": "La sopa está caliente.",
+    "translation": "Polévka je horká.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "la ensalada",
+    "cs": "salát",
+    "type": "podstatné jméno · ženský rod · množné číslo: las ensaladas",
+    "example": "Quiero una ensalada pequeña.",
+    "translation": "Chci malý salát.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "el plato",
+    "cs": "talíř / pokrm",
+    "type": "podstatné jméno · mužský rod · množné číslo: los platos",
+    "example": "El plato está sobre la mesa.",
+    "translation": "Talíř je na stole.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "la cuchara",
+    "cs": "lžíce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las cucharas",
+    "example": "Necesito una cuchara para la sopa.",
+    "translation": "Potřebuji lžíci na polévku.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "el tenedor",
+    "cs": "vidlička",
+    "type": "podstatné jméno · mužský rod · množné číslo: los tenedores",
+    "example": "El tenedor está a la izquierda del plato.",
+    "translation": "Vidlička je vlevo od talíře.",
+    "level": "A1",
+    "topic": "jídlo"
+  },
+  {
+    "es": "el cuchillo",
+    "cs": "nůž",
+    "type": "podstatné jméno · mužský rod · množné číslo: los cuchillos",
+    "example": "Corto el pan con un cuchillo.",
+    "translation": "Krájím chléb nožem.",
+    "level": "A1",
+    "topic": "jídlo"
+  }
+
 ]
 const grammar=[
 {title:"Rod podstatných jmen",body:"Španělská podstatná jména jsou mužského nebo ženského rodu. Koncovky -o a -a jsou užitečná vodítka, nikoli neomylná pravidla. Uč se podstatné jméno vždy společně se členem a všímej si shody přídavných jmen.",examples:["el libro → los libros – mužský rod","la casa → las casas – ženský rod","el problema → los problemas – mužský rod, přestože končí na -a","la mano → las manos – ženský rod, přestože končí na -o"]},
