@@ -7,7 +7,7 @@ Vocabia je především jednoduchá aplikace na učení a opakování španělsk
 
 ## Aktuální funkce
 - mobilní rozhraní se spodní navigací a vlastním maskotem
-- 236 slov a frází včetně tematických lekcí A1–A2 (průběžně rozšiřovaná sada)
+- 245 slov a frází včetně tematických lekcí A1–A2 (průběžně rozšiřovaná sada)
 - tematické lekce: okolí, jídlo, domov, denní rutina, škola a práce, zdraví, volný čas, počasí a cestování
 - slovní kartičky s překladem, slovním druhem, rodem a množným číslem, příkladovou větou a českým překladem
 - přehrávání španělské výslovnosti přes systémové hlasy zařízení
