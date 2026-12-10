@@ -28,3 +28,13 @@ Otevři aplikaci přes HTTPS hosting nebo lokální webový server. Pro instalac
 
 ## Jazyková kontrola
 Slovní zásoba byla rozšířena o tematické sady A1–A2. Výběr témat vychází z kurikula Institutu Cervantes. Přehled metodiky a limitů je v [VOCABULARY_REVIEW.md](./VOCABULARY_REVIEW.md). U podstatných jmen jsou doplněny údaje o rodu a množném čísle, u přídavných jmen tvary podle rodu a čísla a u vybraných výrazů regionální poznámky. Metodika a referenční zdroje jsou v [VOCABULARY_REVIEW.md](./VOCABULARY_REVIEW.md). Nejde zatím o certifikaci rodilým mluvčím ani úplnou lexikografickou kontrolu každého hesla. Rozřazovací test je orientační, hlasová výslovnost závisí na hlasech zařízení a pokrok se zatím ukládá pouze lokálně. Nejsou implementovány cloudový účet ani synchronizace mezi zařízeními.
+
+
+## Nové funkce – Vocabia Quest a gramatická cesta
+- herní centrum s denními misemi, týdenní XP výzvou a vyzvedáváním mincových odměn
+- dobrodružná mapa s postupně odemykanými tematickými světy
+- obchod s kosmetickými doplňky a možností upravit maskota; nákupy používají pouze herní mince
+- skryté úspěchy za dlouhodobý pokrok, zvládnutá slovíčka a gramatiku
+- skládání španělských vět z jednotlivých slov
+- gramatická cesta A1–B2: tematicky seřazené lekce s vysvětlením, příklady a kontrolní otázkou; další lekce se odemykají postupně
+- rozšířené chytré opakování zůstává součástí hlavního slovníkového tréninku
