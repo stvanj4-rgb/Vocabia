@@ -7,7 +7,8 @@ Vocabia je především jednoduchá aplikace na učení a opakování španělsk
 
 ## Aktuální funkce
 - mobilní rozhraní se spodní navigací a vlastním maskotem
-- slovní kartičky s překladem, slovním druhem, příkladovou větou a českým překladem
+- 157 kurátorovaných A1 slov a frází (průběžně rozšiřovaná základní sada)
+- slovní kartičky s překladem, slovním druhem, rodem a množným číslem, příkladovou větou a českým překladem
 - přehrávání španělské výslovnosti přes systémové hlasy zařízení
 - chytré opakování s intervaly podle toho, zda uživatel slovo zvládl
 - vyhledávání ve slovníku
@@ -24,5 +25,5 @@ Aplikace aktuálně neprovádí přímou synchronizaci s účtem Duolingo. Uživ
 ## Spuštění
 Otevři aplikaci přes HTTPS hosting nebo lokální webový server. Pro instalaci na Androidu otevři web v Chrome a použij nabídku **Instalovat aplikaci / Přidat na plochu**.
 
-## Co je stále potřeba rozšířit
-Slovní zásoba je stále počáteční sada, nikoli kompletní odborně revidovaný kurz. Je potřeba ji dále rozšiřovat a jazykově kontrolovat. Rozřazovací test je orientační, hlasová výslovnost závisí na hlasech zařízení a pokrok se zatím ukládá pouze lokálně. Nejsou implementovány cloudový účet ani synchronizace mezi zařízeními.
+## Jazyková kontrola
+Základní sada obsahuje 157 jedinečných záznamů a prošla redakční a gramatickou kontrolou. U podstatných jmen jsou doplněny údaje o rodu a množném čísle, u přídavných jmen tvary podle rodu a čísla a u vybraných výrazů regionální poznámky. Metodika a referenční zdroje jsou v [VOCABULARY_REVIEW.md](./VOCABULARY_REVIEW.md). Nejde zatím o certifikaci rodilým mluvčím ani úplnou lexikografickou kontrolu každého hesla. Rozřazovací test je orientační, hlasová výslovnost závisí na hlasech zařízení a pokrok se zatím ukládá pouze lokálně. Nejsou implementovány cloudový účet ani synchronizace mezi zařízeními.
