@@ -1255,6 +1255,30 @@ const words=[
     "example": "Tengo un perro y un gato.",
     "translation": "Mám psa a kočku.",
     "level": "A1"
+  },
+  {
+    "es": "el mapa",
+    "cs": "mapa",
+    "type": "podstatné jméno · mužský rod · množné číslo: los mapas",
+    "example": "El mapa está sobre la mesa.",
+    "translation": "Mapa je na stole.",
+    "level": "A1"
+  },
+  {
+    "es": "la mano",
+    "cs": "ruka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las manos",
+    "example": "Levanto la mano.",
+    "translation": "Zvedám ruku.",
+    "level": "A1"
+  },
+  {
+    "es": "la foto",
+    "cs": "fotografie",
+    "type": "podstatné jméno · ženský rod · množné číslo: las fotos",
+    "example": "Esta foto es muy bonita.",
+    "translation": "Tato fotografie je moc hezká.",
+    "level": "A1"
   }
 ]
 const grammar=[
@@ -1310,28 +1334,4 @@ function bind(){document.querySelectorAll("[data-action]").forEach(b=>b.addEvent
 document.querySelectorAll(".nav-btn").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
 $(".brand").addEventListener("click",e=>{e.preventDefault();setTab("home");});
 if("serviceWorker"in navigator&&location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-save();home(),
-  {
-    "es": "el mapa",
-    "cs": "mapa",
-    "type": "podstatné jméno · mužský rod · množné číslo: los mapas",
-    "example": "El mapa está sobre la mesa.",
-    "translation": "Mapa je na stole.",
-    "level": "A1"
-  },
-  {
-    "es": "la mano",
-    "cs": "ruka",
-    "type": "podstatné jméno · ženský rod · množné číslo: las manos",
-    "example": "Levanto la mano.",
-    "translation": "Zvedám ruku.",
-    "level": "A1"
-  },
-  {
-    "es": "la foto",
-    "cs": "fotografie",
-    "type": "podstatné jméno · ženský rod · množné číslo: las fotos",
-    "example": "Esta foto es muy bonita.",
-    "translation": "Tato fotografie je moc hezká.",
-    "level": "A1"
-  };
+save();home();
