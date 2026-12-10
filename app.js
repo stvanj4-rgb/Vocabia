@@ -1983,6 +1983,18 @@ const grammar=[
 {title:"Rozdíly mezi Španělskem a Latinskou Amerikou",body:"Španělština má regionální varianty. Ve Španělsku se běžně používá vosotros a slovo ordenador; v mnoha zemích Latinské Ameriky ustedes a computadora. Výrazy jako zumo/jugo nebo patata/papa se liší podle země. Obě varianty jsou správné.",examples:["vosotros habláis – běžné ve Španělsku","ustedes hablan – běžné v Latinské Americe a formální množné oslovení ve Španělsku","zumo (Španělsko) / jugo (většina Latinské Ameriky)","patata (Španělsko) / papa (většina Latinské Ameriky)"]}
 ];
 const courses=[{"id":"komunita","title":"Moje okolí","level":"A1–A2","icon":"🏙️","desc":"Místa, lidé a orientace ve městě"},{"id":"jídlo","title":"Jídlo a restaurace","level":"A1–A2","icon":"🍎","desc":"Jídla, suroviny a objednávání"},{"id":"domov","title":"Domov a domácnost","level":"A1–A2","icon":"🏡","desc":"Předměty, místnosti a domácí činnosti"},{"id":"denní rutina","title":"Každodenní život","level":"A1–A2","icon":"⏰","desc":"Ráno, večer a pravidelné činnosti"},{"id":"škola a práce","title":"Škola a práce","level":"A1–A2","icon":"📚","desc":"Vyučování, úkoly a pracovní den"},{"id":"zdraví","title":"Tělo a zdraví","level":"A1–A2","icon":"🩺","desc":"Části těla a běžné zdravotní situace"},{"id":"volný čas","title":"Volný čas a sport","level":"A1–A2","icon":"⚽","desc":"Záliby, pohyb a zábava"},{"id":"počasí","title":"Počasí a příroda","level":"A1","icon":"🌦️","desc":"Počasí a roční období"},{"id":"cestování","title":"Cestování","level":"A2","icon":"🧳","desc":"Ubytování, jízdenky a cesta"}];
+const topicRules=[
+{id:"jídlo",re:/voda|káva|mléko|chléb|jablko|ovoce|jíst|pít|čaj|sýr|snídan|oběd|večeř|maso|ryb|zelenin|rýže|vejce/i},
+{id:"domov",re:/dům|pokoj|kuchyn|koupeln|stůl|židle|dveře|okno|byt|postel|nábytek/i},
+{id:"komunita",re:/město|vesnice|ulice|obchod|supermarket|restaurace|nádraží|stanice|autobus|vlak|letiště|banka|park|škola/i},
+{id:"cestování",re:/jízden|lístek|cest|hotel|letiště|vlak|autobus|mapa|zavazad|dovolen/i},
+{id:"denní rutina",re:/dnes|zítra|ráno|večer|noc|den|vstáv|spát|pracovat|studovat|chodit|jít|dělat/i},
+{id:"škola a práce",re:/učitel|student|studentka|kniha|sešit|úkol|zkoušk|práce|kancelář|počítač/i},
+{id:"zdraví",re:/hlava|ruka|noha|tělo|zdrav|nemoc|lékař|doktor|bolest|nemocn/i},
+{id:"volný čas",re:/fotbal|sport|hra|hudba|film|číst|kreslit|tančit|zpívat|běhat|trénovat|zápas|tým/i},
+{id:"počasí",re:/počas|déšť|sníh|vítr|slunce|sluneč|mrak|teplo|chlad|léto|zima/i}
+];
+words.forEach(w=>{if(!w.topic){const hit=topicRules.find(rule=>rule.re.test(w.cs+" "+w.es));if(hit)w.topic=hit.id;}});
 const defaults={xp:0,known:[],done:[],daily:0,dailyDate:"",name:"Student",goal:20,streak:0,lastDay:"",reviews:{},level:"A0–A1",duoUnit:"",studyMode:"both",onboardingDone:false};
 let state;try{state=Object.assign({},defaults,JSON.parse(localStorage.getItem("vocabia-state")||"{}"));}catch(e){state={...defaults};}
 state.reviews=state.reviews||{};
