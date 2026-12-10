@@ -1280,6 +1280,693 @@ const words=[
     "translation": "Tato fotografie je moc hezká.",
     "level": "A1"
   }
+,
+
+  {
+    "es": "el vecino",
+    "cs": "soused",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · mužský rod · množné číslo: los vecinos",
+    "example": "El vecino es muy amable.",
+    "translation": "Soused je velmi milý."
+  },
+  {
+    "es": "la vecina",
+    "cs": "sousedka",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · ženský rod · množné číslo: las vecinas",
+    "example": "Mi vecina vive aquí.",
+    "translation": "Moje sousedka bydlí tady."
+  },
+  {
+    "es": "el barrio",
+    "cs": "čtvrť",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · mužský rod · množné číslo: los barrios",
+    "example": "Mi barrio es tranquilo.",
+    "translation": "Moje čtvrť je klidná."
+  },
+  {
+    "es": "la plaza",
+    "cs": "náměstí",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · ženský rod · množné číslo: las plazas",
+    "example": "Nos vemos en la plaza.",
+    "translation": "Uvidíme se na náměstí."
+  },
+  {
+    "es": "el parque",
+    "cs": "park",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · mužský rod · množné číslo: los parques",
+    "example": "Los niños juegan en el parque.",
+    "translation": "Děti si hrají v parku."
+  },
+  {
+    "es": "la farmacia",
+    "cs": "lékárna",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · ženský rod · množné číslo: las farmacias",
+    "example": "La farmacia está abierta.",
+    "translation": "Lékárna je otevřená."
+  },
+  {
+    "es": "el banco",
+    "cs": "banka",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · mužský rod · množné číslo: los bancos",
+    "example": "El banco está cerca del centro.",
+    "translation": "Banka je blízko centra."
+  },
+  {
+    "es": "el mercado",
+    "cs": "trh",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · mužský rod · množné číslo: los mercados",
+    "example": "Compro fruta en el mercado.",
+    "translation": "Kupuji ovoce na trhu."
+  },
+  {
+    "es": "la biblioteca",
+    "cs": "knihovna",
+    "level": "A1",
+    "topic": "komunita",
+    "type": "podstatné jméno · ženský rod · množné číslo: las bibliotecas",
+    "example": "Estudio en la biblioteca.",
+    "translation": "Učím se v knihovně."
+  },
+  {
+    "es": "el semáforo",
+    "cs": "semafor",
+    "level": "A2",
+    "topic": "komunita",
+    "type": "podstatné jméno · mužský rod · množné číslo: los semáforos",
+    "example": "Espera: el semáforo está en rojo.",
+    "translation": "Počkej: na semaforu svítí červená."
+  },
+  {
+    "es": "la acera",
+    "cs": "chodník",
+    "level": "A2",
+    "topic": "komunita",
+    "type": "podstatné jméno · ženský rod · množné číslo: las aceras",
+    "example": "Camina por la acera.",
+    "translation": "Jdi po chodníku."
+  },
+  {
+    "es": "cruzar",
+    "cs": "přejít / přecházet",
+    "level": "A2",
+    "topic": "komunita",
+    "type": "sloveso · -ar",
+    "example": "Cruza la calle con cuidado.",
+    "translation": "Přejdi ulici opatrně."
+  },
+  {
+    "es": "la botella",
+    "cs": "láhev",
+    "level": "A1",
+    "topic": "jídlo",
+    "type": "podstatné jméno · ženský rod · množné číslo: las botellas",
+    "example": "Una botella de agua, por favor.",
+    "translation": "Jednu láhev vody, prosím."
+  },
+  {
+    "es": "la cuenta",
+    "cs": "účet",
+    "level": "A2",
+    "topic": "jídlo",
+    "type": "podstatné jméno · ženský rod · množné číslo: las cuentas",
+    "example": "La cuenta, por favor.",
+    "translation": "Účet, prosím."
+  },
+  {
+    "es": "pedir",
+    "cs": "objednat / požádat",
+    "level": "A2",
+    "topic": "jídlo",
+    "type": "nepravidelné sloveso · e → i v některých tvarech",
+    "example": "Quiero pedir una ensalada.",
+    "translation": "Chci si objednat salát."
+  },
+  {
+    "es": "la almohada",
+    "cs": "polštář",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · ženský rod · množné číslo: las almohadas",
+    "example": "La almohada es muy cómoda.",
+    "translation": "Polštář je velmi pohodlný."
+  },
+  {
+    "es": "la manta",
+    "cs": "deka",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · ženský rod · množné číslo: las mantas",
+    "example": "Necesito una manta.",
+    "translation": "Potřebuji deku."
+  },
+  {
+    "es": "el armario",
+    "cs": "skříň",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · mužský rod · množné číslo: los armarios",
+    "example": "La ropa está en el armario.",
+    "translation": "Oblečení je ve skříni."
+  },
+  {
+    "es": "el espejo",
+    "cs": "zrcadlo",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · mužský rod · množné číslo: los espejos",
+    "example": "Hay un espejo en el baño.",
+    "translation": "V koupelně je zrcadlo."
+  },
+  {
+    "es": "la nevera",
+    "cs": "lednice",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · ženský rod · množné číslo: las neveras",
+    "example": "La leche está en la nevera.",
+    "translation": "Mléko je v lednici."
+  },
+  {
+    "es": "el suelo",
+    "cs": "podlaha / zem",
+    "level": "A2",
+    "topic": "domov",
+    "type": "podstatné jméno · mužský rod",
+    "example": "El suelo está limpio.",
+    "translation": "Podlaha je čistá."
+  },
+  {
+    "es": "la lámpara",
+    "cs": "lampa",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · ženský rod · množné číslo: las lámparas",
+    "example": "Enciende la lámpara, por favor.",
+    "translation": "Rozsviť lampu, prosím."
+  },
+  {
+    "es": "la ducha",
+    "cs": "sprcha",
+    "level": "A1",
+    "topic": "domov",
+    "type": "podstatné jméno · ženský rod · množné číslo: las duchas",
+    "example": "Me ducho por la mañana.",
+    "translation": "Ráno se sprchuji."
+  },
+  {
+    "es": "limpiar",
+    "cs": "uklízet / čistit",
+    "level": "A1",
+    "topic": "domov",
+    "type": "sloveso · -ar",
+    "example": "Limpio mi habitación los sábados.",
+    "translation": "V sobotu uklízím svůj pokoj."
+  },
+  {
+    "es": "ordenar",
+    "cs": "uklízet / uspořádat",
+    "level": "A2",
+    "topic": "domov",
+    "type": "sloveso · -ar",
+    "example": "Ordeno mi escritorio.",
+    "translation": "Uklízím si pracovní stůl."
+  },
+  {
+    "es": "despertarse",
+    "cs": "probudit se",
+    "level": "A1",
+    "topic": "denní rutina",
+    "type": "zvratné sloveso · e → ie",
+    "example": "Me despierto a las seis.",
+    "translation": "Probouzím se v šest."
+  },
+  {
+    "es": "levantarse",
+    "cs": "vstávat",
+    "level": "A1",
+    "topic": "denní rutina",
+    "type": "zvratné sloveso · -ar",
+    "example": "Me levanto temprano.",
+    "translation": "Vstávám brzy."
+  },
+  {
+    "es": "ducharse",
+    "cs": "sprchovat se",
+    "level": "A1",
+    "topic": "denní rutina",
+    "type": "zvratné sloveso · -ar",
+    "example": "Me ducho después de correr.",
+    "translation": "Sprchuji se po běhání."
+  },
+  {
+    "es": "vestirse",
+    "cs": "oblékat se",
+    "level": "A1",
+    "topic": "denní rutina",
+    "type": "zvratné sloveso · e → i",
+    "example": "Me visto antes del desayuno.",
+    "translation": "Oblékám se před snídaní."
+  },
+  {
+    "es": "acostarse",
+    "cs": "jít spát / ulehnout",
+    "level": "A1",
+    "topic": "denní rutina",
+    "type": "zvratné sloveso · o → ue",
+    "example": "Me acuesto a las diez.",
+    "translation": "Chodím spát v deset."
+  },
+  {
+    "es": "preparar",
+    "cs": "připravit",
+    "level": "A1",
+    "topic": "denní rutina",
+    "type": "sloveso · -ar",
+    "example": "Preparo la mochila por la noche.",
+    "translation": "Večer si připravuji batoh."
+  },
+  {
+    "es": "tardar",
+    "cs": "trvat / zabrat čas",
+    "level": "A2",
+    "topic": "denní rutina",
+    "type": "sloveso · -ar",
+    "example": "Tardo veinte minutos en llegar.",
+    "translation": "Cesta mi trvá dvacet minut."
+  },
+  {
+    "es": "a menudo",
+    "cs": "často",
+    "level": "A2",
+    "topic": "denní rutina",
+    "type": "příslovečné spojení",
+    "example": "A menudo leo antes de dormir.",
+    "translation": "Často čtu před spaním."
+  },
+  {
+    "es": "el horario",
+    "cs": "rozvrh / časový plán",
+    "level": "A2",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · mužský rod · množné číslo: los horarios",
+    "example": "Mi horario cambia cada semana.",
+    "translation": "Můj rozvrh se každý týden mění."
+  },
+  {
+    "es": "la asignatura",
+    "cs": "školní předmět",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las asignaturas",
+    "example": "Mi asignatura favorita es historia.",
+    "translation": "Můj oblíbený předmět jsou dějiny."
+  },
+  {
+    "es": "el examen",
+    "cs": "zkouška / test",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · mužský rod · množné číslo: los exámenes",
+    "example": "Mañana tengo un examen.",
+    "translation": "Zítra mám test."
+  },
+  {
+    "es": "los deberes",
+    "cs": "domácí úkoly",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · množné číslo",
+    "example": "Hago los deberes después de clase.",
+    "translation": "Dělám domácí úkoly po vyučování."
+  },
+  {
+    "es": "la pregunta",
+    "cs": "otázka",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las preguntas",
+    "example": "Tengo una pregunta.",
+    "translation": "Mám otázku."
+  },
+  {
+    "es": "la respuesta",
+    "cs": "odpověď",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las respuestas",
+    "example": "No sé la respuesta.",
+    "translation": "Nevím odpověď."
+  },
+  {
+    "es": "explicar",
+    "cs": "vysvětlit",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "sloveso · -ar",
+    "example": "La profesora explica la palabra.",
+    "translation": "Učitelka vysvětluje to slovo."
+  },
+  {
+    "es": "la reunión",
+    "cs": "schůzka / porada",
+    "level": "A2",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las reuniones",
+    "example": "La reunión empieza a las nueve.",
+    "translation": "Schůzka začíná v devět."
+  },
+  {
+    "es": "el compañero",
+    "cs": "spolužák / kolega",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · mužský rod · množné číslo: los compañeros",
+    "example": "Mi compañero habla inglés.",
+    "translation": "Můj spolužák mluví anglicky."
+  },
+  {
+    "es": "la compañera",
+    "cs": "spolužačka / kolegyně",
+    "level": "A1",
+    "topic": "škola a práce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las compañeras",
+    "example": "Mi compañera es muy simpática.",
+    "translation": "Moje spolužačka je velmi sympatická."
+  },
+  {
+    "es": "el cuerpo",
+    "cs": "tělo",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · mužský rod",
+    "example": "Me duele el cuerpo.",
+    "translation": "Bolí mě tělo."
+  },
+  {
+    "es": "la cabeza",
+    "cs": "hlava",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · ženský rod",
+    "example": "Me duele la cabeza.",
+    "translation": "Bolí mě hlava."
+  },
+  {
+    "es": "la espalda",
+    "cs": "záda",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · ženský rod",
+    "example": "Me duele la espalda.",
+    "translation": "Bolí mě záda."
+  },
+  {
+    "es": "el brazo",
+    "cs": "paže / ruka",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · mužský rod · množné číslo: los brazos",
+    "example": "Levanto el brazo.",
+    "translation": "Zvedám paži."
+  },
+  {
+    "es": "la pierna",
+    "cs": "noha",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · ženský rod · množné číslo: las piernas",
+    "example": "Me duele la pierna.",
+    "translation": "Bolí mě noha."
+  },
+  {
+    "es": "el pie",
+    "cs": "chodidlo / noha",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · mužský rod · množné číslo: los pies",
+    "example": "Tengo frío en los pies.",
+    "translation": "Je mi zima na nohy."
+  },
+  {
+    "es": "la fiebre",
+    "cs": "horečka",
+    "level": "A2",
+    "topic": "zdraví",
+    "type": "podstatné jméno · ženský rod",
+    "example": "Tengo fiebre desde ayer.",
+    "translation": "Mám od včerejška horečku."
+  },
+  {
+    "es": "el médico / la médica",
+    "cs": "lékař / lékařka",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "podstatné jméno · mužský a ženský rod",
+    "example": "Necesito hablar con el médico.",
+    "translation": "Potřebuji mluvit s lékařem."
+  },
+  {
+    "es": "enfermo / enferma",
+    "cs": "nemocný / nemocná",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "přídavné jméno · tvary podle rodu a čísla",
+    "example": "Hoy estoy enfermo.",
+    "translation": "Dnes jsem nemocný."
+  },
+  {
+    "es": "descansar",
+    "cs": "odpočívat",
+    "level": "A1",
+    "topic": "zdraví",
+    "type": "sloveso · -ar",
+    "example": "Necesitas descansar.",
+    "translation": "Potřebuješ odpočívat."
+  },
+  {
+    "es": "el partido",
+    "cs": "zápas",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "podstatné jméno · mužský rod · množné číslo: los partidos",
+    "example": "El partido empieza a las cinco.",
+    "translation": "Zápas začíná v pět."
+  },
+  {
+    "es": "entrenar",
+    "cs": "trénovat",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "sloveso · -ar",
+    "example": "Entreno tres veces por semana.",
+    "translation": "Trénuji třikrát týdně."
+  },
+  {
+    "es": "el equipo",
+    "cs": "tým",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "podstatné jméno · mužský rod · množné číslo: los equipos",
+    "example": "Mi equipo juega hoy.",
+    "translation": "Můj tým dnes hraje."
+  },
+  {
+    "es": "la música",
+    "cs": "hudba",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "podstatné jméno · ženský rod",
+    "example": "Escucho música todos los días.",
+    "translation": "Každý den poslouchám hudbu."
+  },
+  {
+    "es": "la película",
+    "cs": "film",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "podstatné jméno · ženský rod · množné číslo: las películas",
+    "example": "Vemos una película esta noche.",
+    "translation": "Dnes večer se díváme na film."
+  },
+  {
+    "es": "dibujar",
+    "cs": "kreslit",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "sloveso · -ar",
+    "example": "Mi hermana sabe dibujar.",
+    "translation": "Moje sestra umí kreslit."
+  },
+  {
+    "es": "viajar",
+    "cs": "cestovat",
+    "level": "A1",
+    "topic": "volný čas",
+    "type": "sloveso · -ar",
+    "example": "Quiero viajar por España.",
+    "translation": "Chci cestovat po Španělsku."
+  },
+  {
+    "es": "la entrada",
+    "cs": "vstupenka / vstup",
+    "level": "A2",
+    "topic": "volný čas",
+    "type": "podstatné jméno · ženský rod · množné číslo: las entradas",
+    "example": "Compro dos entradas para el cine.",
+    "translation": "Kupuji dvě vstupenky do kina."
+  },
+  {
+    "es": "la lluvia",
+    "cs": "déšť",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "podstatné jméno · ženský rod",
+    "example": "La lluvia empieza por la tarde.",
+    "translation": "Déšť začíná odpoledne."
+  },
+  {
+    "es": "la nieve",
+    "cs": "sníh",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "podstatné jméno · ženský rod",
+    "example": "En invierno hay nieve en las montañas.",
+    "translation": "V zimě je na horách sníh."
+  },
+  {
+    "es": "el viento",
+    "cs": "vítr",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "podstatné jméno · mužský rod",
+    "example": "Hoy hace mucho viento.",
+    "translation": "Dnes hodně fouká."
+  },
+  {
+    "es": "la nube",
+    "cs": "mrak",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "podstatné jméno · ženský rod · množné číslo: las nubes",
+    "example": "Hay muchas nubes en el cielo.",
+    "translation": "Na obloze je mnoho mraků."
+  },
+  {
+    "es": "soleado / soleada",
+    "cs": "slunečný / slunečná",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "přídavné jméno · tvary podle rodu a čísla",
+    "example": "Mañana será un día soleado.",
+    "translation": "Zítra bude slunečný den."
+  },
+  {
+    "es": "hacer frío",
+    "cs": "být chladno",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "ustálené slovesné spojení",
+    "example": "En enero hace frío.",
+    "translation": "V lednu je chladno."
+  },
+  {
+    "es": "hacer calor",
+    "cs": "být horko",
+    "level": "A1",
+    "topic": "počasí",
+    "type": "ustálené slovesné spojení",
+    "example": "En verano hace mucho calor.",
+    "translation": "V létě je velké horko."
+  },
+  {
+    "es": "el billete de ida y vuelta",
+    "cs": "zpáteční jízdenka",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "ustálené podstatné jméno · mužský rod",
+    "example": "Quiero un billete de ida y vuelta.",
+    "translation": "Chci zpáteční jízdenku."
+  },
+  {
+    "es": "la maleta",
+    "cs": "kufr",
+    "level": "A1",
+    "topic": "cestování",
+    "type": "podstatné jméno · ženský rod · množné číslo: las maletas",
+    "example": "Mi maleta es pequeña.",
+    "translation": "Můj kufr je malý."
+  },
+  {
+    "es": "la reserva",
+    "cs": "rezervace",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "podstatné jméno · ženský rod · množné číslo: las reservas",
+    "example": "Tengo una reserva para dos personas.",
+    "translation": "Mám rezervaci pro dvě osoby."
+  },
+  {
+    "es": "el alojamiento",
+    "cs": "ubytování",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "podstatné jméno · mužský rod",
+    "example": "Buscamos alojamiento cerca del centro.",
+    "translation": "Hledáme ubytování blízko centra."
+  },
+  {
+    "es": "la salida",
+    "cs": "odjezd / východ",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "podstatné jméno · ženský rod · množné číslo: las salidas",
+    "example": "La salida del tren es a las diez.",
+    "translation": "Odjezd vlaku je v deset."
+  },
+  {
+    "es": "la llegada",
+    "cs": "příjezd / příchod",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "podstatné jméno · ženský rod · množné číslo: las llegadas",
+    "example": "La llegada está prevista para las seis.",
+    "translation": "Příjezd je plánován na šestou."
+  },
+  {
+    "es": "perder",
+    "cs": "ztratit / zmeškat",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "nepravidelné sloveso · e → ie v některých tvarech",
+    "example": "No quiero perder el autobús.",
+    "translation": "Nechci zmeškat autobus."
+  },
+  {
+    "es": "reservar",
+    "cs": "rezervovat",
+    "level": "A2",
+    "topic": "cestování",
+    "type": "sloveso · -ar",
+    "example": "Quiero reservar una habitación.",
+    "translation": "Chci rezervovat pokoj."
+  }
+
 ]
 const grammar=[
 {title:"Rod podstatných jmen",body:"Španělská podstatná jména jsou mužského nebo ženského rodu. Koncovky -o a -a jsou užitečná vodítka, nikoli neomylná pravidla. Uč se podstatné jméno vždy společně se členem a všímej si shody přídavných jmen.",examples:["el libro → los libros – mužský rod","la casa → las casas – ženský rod","el problema → los problemas – mužský rod, přestože končí na -a","la mano → las manos – ženský rod, přestože končí na -o"]},
@@ -1295,12 +1982,13 @@ const grammar=[
 {title:"Výslovnost a přízvuk",body:"Přízvuk je důležitý pro výslovnost i význam. Samohlásky a, e, i, o, u se vyslovují poměrně stálým způsobem. Písmeno ñ je samostatné písmeno a vyslovuje se podobně jako české ň. Přízvuková znaménka se musí psát.",examples:["año – rok; ano – konečník (pozor na ñ)","sí – ano; si – jestli","papá – táta; papa – brambora v některých regionech"]},
 {title:"Rozdíly mezi Španělskem a Latinskou Amerikou",body:"Španělština má regionální varianty. Ve Španělsku se běžně používá vosotros a slovo ordenador; v mnoha zemích Latinské Ameriky ustedes a computadora. Výrazy jako zumo/jugo nebo patata/papa se liší podle země. Obě varianty jsou správné.",examples:["vosotros habláis – běžné ve Španělsku","ustedes hablan – běžné v Latinské Americe a formální množné oslovení ve Španělsku","zumo (Španělsko) / jugo (většina Latinské Ameriky)","patata (Španělsko) / papa (většina Latinské Ameriky)"]}
 ];
+const courses=[{"id":"komunita","title":"Moje okolí","level":"A1–A2","icon":"🏙️","desc":"Místa, lidé a orientace ve městě"},{"id":"jídlo","title":"Jídlo a restaurace","level":"A1–A2","icon":"🍎","desc":"Jídla, suroviny a objednávání"},{"id":"domov","title":"Domov a domácnost","level":"A1–A2","icon":"🏡","desc":"Předměty, místnosti a domácí činnosti"},{"id":"denní rutina","title":"Každodenní život","level":"A1–A2","icon":"⏰","desc":"Ráno, večer a pravidelné činnosti"},{"id":"škola a práce","title":"Škola a práce","level":"A1–A2","icon":"📚","desc":"Vyučování, úkoly a pracovní den"},{"id":"zdraví","title":"Tělo a zdraví","level":"A1–A2","icon":"🩺","desc":"Části těla a běžné zdravotní situace"},{"id":"volný čas","title":"Volný čas a sport","level":"A1–A2","icon":"⚽","desc":"Záliby, pohyb a zábava"},{"id":"počasí","title":"Počasí a příroda","level":"A1","icon":"🌦️","desc":"Počasí a roční období"},{"id":"cestování","title":"Cestování","level":"A2","icon":"🧳","desc":"Ubytování, jízdenky a cesta"}];
 const defaults={xp:0,known:[],done:[],daily:0,dailyDate:"",name:"Student",goal:20,streak:0,lastDay:"",reviews:{},level:"A0–A1",duoUnit:"",studyMode:"both",onboardingDone:false};
 let state;try{state=Object.assign({},defaults,JSON.parse(localStorage.getItem("vocabia-state")||"{}"));}catch(e){state={...defaults};}
 state.reviews=state.reviews||{};
 function dateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");}
 const todayKey=dateKey();if(state.dailyDate!==todayKey){state.daily=0;state.dailyDate=todayKey;}
-let activeQuestion=null,selected=null,answered=false,flashIndex=0,flashList=[];
+let activeQuestion=null,selected=null,answered=false,flashIndex=0,flashList=[],flashTitle="";
 function save(){localStorage.setItem("vocabia-state",JSON.stringify(state));$("#xp").textContent=state.xp;$("#streak").textContent=state.streak;}
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200);}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
@@ -1311,18 +1999,20 @@ function markWord(w,quality){const r=reviewInfo(w);r.seen++;if(quality){r.correc
 function addXP(n){state.xp+=n;state.daily+=n;updateStreak();save();}
 function setTab(tab){document.querySelectorAll(".nav-btn").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));({home,learn,practice,progress,profile}[tab]||home)();}
 function home(){const pct=Math.min(100,Math.round(state.daily/state.goal*100)),due=dueWords().length;$("#view").innerHTML='<section class="hero"><div class="hero-row"><div><div class="eyebrow" style="color:#a7ead0">¡HOLA! · TVÁ ŠPANĚLŠTINA</div><h1>¡Hola, '+esc(state.name)+'!</h1><p>Krátká dávka slovíček každý den. Vocabia ti pomůže s Duolingem i bez něj.</p><button class="btn light" data-action="flash">Začít se slovíčky →</button></div><img class="hero-mascot" src="assets/mascot.svg" alt="Maskot Vocabie"></div></section><div class="section-head"><h2>Dnešní učení</h2><span class="pill">'+state.daily+' / '+state.goal+' XP</span></div><div class="grid-two"><div class="mini-stat"><strong>'+words.filter(w=>!state.reviews[w.es]).length+'</strong><span>Nová slovíčka</span></div><div class="mini-stat"><strong>'+due+'</strong><span>K opakování</span></div></div><section class="card" style="margin-top:13px"><div class="daily-card"><div class="daily-icon">🎯</div><div style="flex:1"><h3>Denní cíl</h3><p>Stačí pár minut každý den.</p></div><b>'+pct+' %</b></div><div class="progress-track"><div class="progress-fill" style="width:'+pct+'%"></div></div></section><div class="section-head"><h2>Rychlý start</h2></div><div class="path-list"><div class="path-item" data-action="flash"><div class="path-dot">🃏</div><div><h3>Učit se nová slovíčka</h3><p>Kartičky, výslovnost a příklady</p></div><span class="arrow">›</span></div><div class="path-item" data-action="review"><div class="path-dot">🔁</div><div><h3>Opakovat slovíčka</h3><p>'+due+' slov čeká na zopakování</p></div><span class="arrow">›</span></div><div class="path-item" data-action="duo"><div class="path-dot">🦉</div><div><h3>Doplněk k Duolingu</h3><p>Nastav si úroveň a aktuální lekci</p></div><span class="arrow">›</span></div></div><div class="section-head"><h2>Tvůj přehled</h2><a data-tab-link="progress">Podrobnosti</a></div><div class="grid-two"><div class="mini-stat"><strong>'+state.xp+'</strong><span>Celkem XP</span></div><div class="mini-stat"><strong>'+state.known.length+'</strong><span>Zvládnutá slovíčka</span></div></div>';bind();}
-function learn(){$("#view").innerHTML='<div class="eyebrow">HLAVNÍ UČENÍ</div><h1>Slovíčka jednoduše.</h1><p class="muted">Vyber si krátkou aktivitu. Vocabia si bude pamatovat, co už znáš a co je potřeba zopakovat.</p><div class="path-list"><div class="path-item" data-action="flash"><div class="path-dot">🃏</div><div><h3>Nová slovíčka</h3><p>Uč se pomocí přehledných kartiček</p></div><span class="arrow">›</span></div><div class="path-item" data-action="review"><div class="path-dot">🔁</div><div><h3>Chytré opakování</h3><p>'+dueWords().length+' slov je připraveno k opakování</p></div><span class="arrow">›</span></div><div class="path-item" data-action="vocab"><div class="path-dot">📚</div><div><h3>Celý slovník</h3><p>Hledej a procházej všechna dostupná slova</p></div><span class="arrow">›</span></div><div class="path-item" data-action="grammar"><div class="path-dot">📘</div><div><h3>Gramatické základy</h3><p>Krátká vysvětlení a příklady</p></div><span class="arrow">›</span></div><div class="path-item" data-action="placement"><div class="path-dot">🧭</div><div><h3>Zjistit moji úroveň</h3><p>Krátký rozřazovací test</p></div><span class="arrow">›</span></div></div>';bind();}
+function learn(){$("#view").innerHTML='<div class="eyebrow">HLAVNÍ UČENÍ</div><h1>Slovíčka jednoduše.</h1><p class="muted">Vyber si krátkou aktivitu. Vocabia si bude pamatovat, co už znáš a co je potřeba zopakovat.</p><div class="path-list"><div class="path-item" data-action="courses"><div class="path-dot">🗂️</div><div><h3>Tematické lekce</h3><p>Uč se po malých logických celcích podle úrovně A1–A2</p></div><span class="arrow">›</span></div><div class="path-item" data-action="flash"><div class="path-dot">🃏</div><div><h3>Všechna nová slovíčka</h3><p>Uč se pomocí přehledných kartiček</p></div><span class="arrow">›</span></div><div class="path-item" data-action="review"><div class="path-dot">🔁</div><div><h3>Chytré opakování</h3><p>'+dueWords().length+' slov je připraveno k opakování</p></div><span class="arrow">›</span></div><div class="path-item" data-action="vocab"><div class="path-dot">📚</div><div><h3>Celý slovník</h3><p>Hledej a procházej všechna dostupná slova</p></div><span class="arrow">›</span></div><div class="path-item" data-action="grammar"><div class="path-dot">📘</div><div><h3>Gramatické základy</h3><p>Krátká vysvětlení a příklady</p></div><span class="arrow">›</span></div><div class="path-item" data-action="placement"><div class="path-dot">🧭</div><div><h3>Zjistit moji úroveň</h3><p>Krátký rozřazovací test</p></div><span class="arrow">›</span></div></div>';bind();}
 function practice(){$("#view").innerHTML='<div class="eyebrow">PROCVIČOVÁNÍ</div><h1>Vyzkoušej si slovíčka.</h1><p class="muted">Nejdřív se slovo nauč, potom si ověř, že ho dokážeš vybavit i bez nápovědy.</p><div class="path-list"><div class="path-item" data-action="quiz"><div class="path-dot">☝️</div><div><h3>Vyber správný překlad</h3><p>Španělsky → česky</p></div><span class="arrow">›</span></div><div class="path-item" data-action="write"><div class="path-dot">✍️</div><div><h3>Napiš překlad</h3><p>Česky → španělsky</p></div><span class="arrow">›</span></div><div class="path-item" data-action="listen"><div class="path-dot">🎧</div><div><h3>Poslechni a poznej</h3><p>Procvič rozpoznávání podle zvuku</p></div><span class="arrow">›</span></div></div><div class="card"><h3>Tvá slovní zásoba</h3><p class="muted">'+state.known.length+' z '+words.length+' slov máš zatím označených jako zvládnutá.</p></div>';bind();}
 function progress(){const pct=Math.min(100,Math.round(state.daily/state.goal*100)),mastered=state.known.length,due=dueWords().length;$("#view").innerHTML='<div class="eyebrow">TVŮJ POKROK</div><h1>Každé slovíčko se počítá.</h1><div class="grid-two"><div class="mini-stat"><strong>'+state.xp+'</strong><span>Celkem XP</span></div><div class="mini-stat"><strong>'+mastered+'</strong><span>Zvládnutá slova</span></div><div class="mini-stat"><strong>'+due+'</strong><span>K opakování</span></div><div class="mini-stat"><strong>'+state.streak+'</strong><span>Denní série</span></div></div><div class="section-head"><h2>Dnešní cíl</h2><span class="pill">'+pct+' %</span></div><div class="card"><div class="progress-track"><div class="progress-fill" style="width:'+pct+'%"></div></div><p class="muted">'+state.daily+' z '+state.goal+' XP dnes</p></div><div class="section-head"><h2>Jak na tom jsi</h2></div><div class="card"><p class="muted">Zvládnutá slovíčka: <b>'+mastered+'</b> z '+words.length+'. Každé slovo se po správné odpovědi zařadí do opakování. Pokud ho zapomeneš, vrátí se dříve.</p></div><div class="section-head"><h2>Slova, která už znáš</h2></div><div class="card">'+(state.known.length?state.known.map(esc).join(" · "):'<p class="muted">Zatím žádná. Začni první sadou kartiček.</p>')+'</div>'; }
 function profile(){$("#view").innerHTML='<div class="eyebrow">TVŮJ PROFIL</div><h1>Nastav si Vocabii.</h1><div class="card" style="text-align:center"><img src="assets/mascot.svg" style="width:92px" alt="Maskot Vocabie"><h2>'+esc(state.name)+'</h2><p class="muted">Úroveň: '+esc(state.level)+'</p></div><div class="card"><label for="nameField"><b>Jak ti máme říkat?</b></label><input class="field" id="nameField" value="'+esc(state.name)+'" maxlength="24"><button class="btn" data-action="saveName">Uložit jméno</button></div><div class="card"><h3>Denní cíl</h3><p class="muted">Kolik XP chceš získat každý den?</p><div class="badge-row">'+[10,20,30,50].map(n=>'<button class="btn '+(state.goal===n?'':'outline')+'" data-goal="'+n+'">'+n+' XP</button>').join("")+'</div></div><div class="card"><h3>Jak Vocabii používáš?</h3><p class="muted">Můžeš ji používat samostatně nebo jako doplněk k Duolingu.</p><button class="btn outline" data-action="duo">Nastavení Duolingo režimu</button></div><button class="btn outline" data-action="reset">Vymazat lokální pokrok</button>';bind();document.querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>{state.goal=Number(b.dataset.goal);save();profile();toast("Denní cíl změněn.");});}
-function flashcards(review=false){flashList=(review?dueWords():words.filter(w=>!state.reviews[w.es])).slice(0,12);if(!flashList.length){$("#view").innerHTML='<div class="empty"><img src="assets/mascot.svg" alt=""><h1>'+(review?"Všechno zopakováno!":"Zatím umíš všechna dostupná slovíčka.")+'</h1><p class="muted">'+(review?"Zatím nemáš žádná slovíčka naplánovaná k opakování. Vrať se později.":"Můžeš si projít slovník nebo procvičit už naučená slova.")+'</p><button class="btn" data-action="home">Zpět na domů</button></div>';bind();return;}flashIndex=0;showFlash(false,review);}
-function showFlash(revealed,review){const w=flashList[flashIndex];$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="learn">‹</button><div style="flex:1"><div class="progress-track" style="margin:0"><div class="progress-fill" style="width:'+Math.round((flashIndex+1)/flashList.length*100)+'%"></div></div></div><span class="muted">'+(flashIndex+1)+'/'+flashList.length+'</span></div><div class="eyebrow">'+(review?"CHYTRÉ OPAKOVÁNÍ":"NOVÁ SLOVÍČKA")+'</div><div class="flash-card"><div class="flash-label">ŠPANĚLSKY</div><div class="word-big">'+esc(w.es)+'</div><button class="btn outline" data-speak="'+esc(w.es)+'">🔊 Poslechnout výslovnost</button>'+(revealed?'<div class="flash-divider"></div><div class="flash-label">ČESKY</div><h2>'+esc(w.cs)+'</h2><p class="muted">'+esc(w.type)+'</p><div class="word-detail"><b>'+esc(w.example)+'</b><br><span class="muted">'+esc(w.translation)+'</span></div>':'<p class="muted">Zkus si význam nejdřív vybavit. Potom otoč kartičku.</p>')+'</div>'+(revealed?'<p class="muted">Jak dobře sis slovíčko zapamatoval/a?</p><div class="flash-actions"><button class="btn outline" data-quality="0">Ještě neumím</button><button class="btn" data-quality="1">Už umím ✓</button></div>':'<button class="btn block" data-action="reveal">Zobrazit překlad</button>');bind();document.querySelectorAll("[data-quality]").forEach(b=>b.onclick=()=>{markWord(w,Number(b.dataset.quality));if(Number(b.dataset.quality))addXP(2);nextFlash(review);});}
+function flashcards(review=false){flashTitle=review?"Opakování":"Nová slovíčka";flashList=(review?dueWords():words.filter(w=>!state.reviews[w.es])).slice(0,12);if(!flashList.length){$("#view").innerHTML='<div class="empty"><img src="assets/mascot.svg" alt=""><h1>'+(review?"Všechno zopakováno!":"Zatím umíš všechna dostupná slovíčka.")+'</h1><p class="muted">'+(review?"Zatím nemáš žádná slovíčka naplánovaná k opakování. Vrať se později.":"Můžeš si projít slovník nebo procvičit už naučená slova.")+'</p><button class="btn" data-action="home">Zpět na domů</button></div>';bind();return;}flashIndex=0;showFlash(false,review);}
+function showFlash(revealed,review){const w=flashList[flashIndex];$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="learn">‹</button><div style="flex:1"><div class="progress-track" style="margin:0"><div class="progress-fill" style="width:'+Math.round((flashIndex+1)/flashList.length*100)+'%"></div></div></div><span class="muted">'+(flashIndex+1)+'/'+flashList.length+'</span></div><div class="eyebrow">'+(review?"CHYTRÉ OPAKOVÁNÍ":esc(flashTitle||"NOVÁ SLOVÍČKA"))+'</div><div class="flash-card"><div class="flash-label">ŠPANĚLSKY</div><div class="word-big">'+esc(w.es)+'</div><button class="btn outline" data-speak="'+esc(w.es)+'">🔊 Poslechnout výslovnost</button>'+(revealed?'<div class="flash-divider"></div><div class="flash-label">ČESKY</div><h2>'+esc(w.cs)+'</h2><p class="muted">'+esc(w.type)+'</p><div class="word-detail"><b>'+esc(w.example)+'</b><br><span class="muted">'+esc(w.translation)+'</span></div>':'<p class="muted">Zkus si význam nejdřív vybavit. Potom otoč kartičku.</p>')+'</div>'+(revealed?'<p class="muted">Jak dobře sis slovíčko zapamatoval/a?</p><div class="flash-actions"><button class="btn outline" data-quality="0">Ještě neumím</button><button class="btn" data-quality="1">Už umím ✓</button></div>':'<button class="btn block" data-action="reveal">Zobrazit překlad</button>');bind();document.querySelectorAll("[data-quality]").forEach(b=>b.onclick=()=>{markWord(w,Number(b.dataset.quality));if(Number(b.dataset.quality))addXP(2);nextFlash(review);});}
 function nextFlash(review){flashIndex++;if(flashIndex>=flashList.length){$("#view").innerHTML='<div class="empty"><img src="assets/mascot.svg" alt=""><div class="eyebrow">HOTOVO</div><h1>¡Muy bien!</h1><p class="muted">Prošel/prošla jsi '+flashList.length+' slovíček. Vocabia si zapamatovala, která máš zopakovat.</p><button class="btn" data-action="home">Zpět na domů</button>';bind();return;}showFlash(false,review);}
 function startQuiz(mode,items){const pool=items||words;activeQuestion={mode,index:0,correct:0,items:pool.slice().sort(()=>Math.random()-.5).slice(0,Math.min(8,pool.length))};showQuestion();}
 function showQuestion(){const q=activeQuestion,item=q.items[q.index];let choices=[item.cs];words.filter(w=>w.cs!==item.cs).sort(()=>Math.random()-.5).slice(0,3).forEach(w=>choices.push(w.cs));choices=choices.sort(()=>Math.random()-.5);selected=null;answered=false;$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="learn">‹</button><div style="flex:1"><div class="progress-track" style="margin:0"><div class="progress-fill" style="width:'+Math.round(q.index/q.items.length*100)+'%"></div></div></div><span class="muted">'+(q.index+1)+'/'+q.items.length+'</span></div><div class="eyebrow">VYBER SPRÁVNÝ PŘEKLAD</div><div class="question">Co znamená toto slovo?</div><div class="word-big">'+esc(item.es)+'</div><button class="btn outline" data-speak="'+esc(item.es)+'">🔊 Poslechnout</button><div class="answer-list">'+choices.map(c=>'<button class="answer" data-answer="'+esc(c)+'">'+esc(c)+'</button>').join("")+'</div><div id="feedback"></div><div class="lesson-footer"><button class="btn" id="checkBtn" disabled>Vyhodnotit odpověď</button></div>';bind();document.querySelectorAll("[data-answer]").forEach(b=>b.onclick=()=>{if(answered)return;selected=b.dataset.answer;document.querySelectorAll("[data-answer]").forEach(x=>x.classList.toggle("selected",x===b));$("#checkBtn").disabled=false;});$("#checkBtn").onclick=checkAnswer;}
 function checkAnswer(){if(!selected||answered)return;answered=true;const q=activeQuestion,item=q.items[q.index],ok=selected===item.cs;document.querySelectorAll("[data-answer]").forEach(b=>{if(b.dataset.answer===item.cs)b.classList.add("correct");else if(b.dataset.answer===selected)b.classList.add("wrong");});$("#feedback").innerHTML='<div class="feedback '+(ok?"good":"bad")+'">'+(ok?"Výborně! Správná odpověď.":"Ještě ne. Správně je: "+esc(item.cs))+'<br><small>'+esc(item.example)+' – '+esc(item.translation)+'</small></div>';markWord(item,ok);if(ok)q.correct++;$("#checkBtn").textContent=q.index===q.items.length-1?"Dokončit":"Pokračovat";$("#checkBtn").disabled=false;$("#checkBtn").onclick=()=>{if(q.index<q.items.length-1){q.index++;showQuestion();}else finishQuiz(q);};}
 function updateStreak(){const today=dateKey();if(state.lastDay===today)return;const y=new Date();y.setDate(y.getDate()-1);state.streak=state.lastDay===dateKey(y)?state.streak+1:1;state.lastDay=today;}
 function finishQuiz(q){const earned=q.correct*5;addXP(earned);$("#view").innerHTML='<div class="empty"><img src="assets/mascot.svg" alt="Maskot Vocabie"><div class="eyebrow">PROCVIČOVÁNÍ DOKONČENO</div><h1>¡Muy bien!</h1><p class="muted">Máš za sebou další krok na cestě ke španělštině.</p><div class="grid-two" style="text-align:left;margin:20px 0"><div class="mini-stat"><strong>+'+earned+'</strong><span>Získané XP</span></div><div class="mini-stat"><strong>'+q.correct+'/'+q.items.length+'</strong><span>Správné odpovědi</span></div></div><button class="btn" data-action="home">Zpět na domů</button></div>';bind();toast("Zkušenosti přičteny!");}
+function coursesView(){const html=courses.map(c=>{const list=words.filter(w=>w.topic===c.id);const learned=list.filter(w=>state.reviews[w.es]);return '<div class="path-item" data-course="'+esc(c.id)+'"><div class="path-dot">'+c.icon+'</div><div style="flex:1"><h3>'+esc(c.title)+'</h3><p>'+esc(c.desc)+'</p><small class="muted">'+list.length+' slov · '+learned.length+' procvičeno · '+c.level+'</small></div><span class="arrow">›</span></div>';}).join("");$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="learn">‹</button><div><div class="eyebrow">TEMATICKÉ LEKCE</div><h2 style="margin:0">Vyber si téma</h2></div></div><p class="muted">Krátké sady slovíček, které spolu souvisí. Každé slovo má český význam, příklad a gramatickou poznámku.</p><div class="path-list">'+html+'</div>';bind();document.querySelectorAll("[data-course]").forEach(b=>b.onclick=()=>unitFlashcards(b.dataset.course));}
+function unitFlashcards(id){const c=courses.find(x=>x.id===id);if(!c)return;const pool=words.filter(w=>w.topic===id);if(!pool.length){toast("Tato lekce zatím nemá slovíčka.");return;}const fresh=pool.filter(w=>!state.reviews[w.es]);flashTitle=c.title;flashList=(fresh.length?fresh:pool).slice(0,12);flashIndex=0;showFlash(false,false);}
 function vocab(){renderDictionary(words);}
 function renderDictionary(list){$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="learn">‹</button><div><div class="eyebrow">SLOVNÍ ZÁSOBA</div><h2 style="margin:0">Tvůj slovník</h2></div></div><input class="field" id="wordSearch" placeholder="Hledat španělsky nebo česky…"><div class="word-list" id="wordList">'+list.map(w=>'<article class="card"><div class="daily-card"><div style="flex:1"><h3>'+esc(w.es)+'</h3><p class="muted" style="margin:0">'+esc(w.cs)+' · '+esc(w.type)+'</p></div><button class="btn outline" data-speak="'+esc(w.es)+'">🔊</button></div><div class="word-detail"><b>'+esc(w.example)+'</b><br><span class="muted">'+esc(w.translation)+'</span></div><small class="muted">'+(state.known.includes(w.es)?"✓ Zvládnuté":"V učebním seznamu")+'</small></article>').join("")+'</div>';bind();$("#wordSearch").oninput=()=>{const q=$("#wordSearch").value.toLocaleLowerCase("cs");const filtered=words.filter(w=>(w.es+" "+w.cs+" "+w.type).toLocaleLowerCase("cs").includes(q));$("#wordList").innerHTML=filtered.map(w=>'<article class="card"><div class="daily-card"><div style="flex:1"><h3>'+esc(w.es)+'</h3><p class="muted" style="margin:0">'+esc(w.cs)+' · '+esc(w.type)+'</p></div><button class="btn outline" data-speak="'+esc(w.es)+'">🔊</button></div><div class="word-detail"><b>'+esc(w.example)+'</b><br><span class="muted">'+esc(w.translation)+'</span></div></article>').join("")||'<p class="muted">Nic jsme nenašli.</p>';document.querySelectorAll("[data-speak]").forEach(b=>b.onclick=()=>speak(b.dataset.speak));};}
 function grammarView(){$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="learn">‹</button><div><div class="eyebrow">GRAMATIKA</div><h2 style="margin:0">Základy španělštiny</h2></div></div>'+grammar.map(g=>'<article class="card"><span class="pill">Základy</span><h2 style="margin-top:12px">'+esc(g.title)+'</h2><p class="muted">'+esc(g.body)+'</p><div class="word-detail" style="text-align:left">'+g.examples.map(x=>'<p style="margin:7px 0">'+esc(x)+'</p>').join("")+'</div></article>').join("");}
@@ -1330,7 +2020,7 @@ function writeMode(){const w=words[Math.floor(Math.random()*words.length)];$("#v
 function listenMode(){const w=words[Math.floor(Math.random()*words.length)];let opts=[w,...words.filter(x=>x.es!==w.es).sort(()=>Math.random()-.5).slice(0,3)].sort(()=>Math.random()-.5);$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="practice">‹</button><div class="eyebrow">POSLECH</div></div><h1>Co právě slyšíš?</h1><p class="muted">Poslechni si španělské slovo a vyber jeho význam.</p><div class="card" style="text-align:center"><button class="btn" id="playListen">🔊 Přehrát slovo</button></div><div class="answer-list">'+opts.map(x=>'<button class="answer" data-listen="'+esc(x.es)+'">'+esc(x.cs)+'</button>').join("")+'</div><div id="listenFeedback"></div>';$("#playListen").onclick=()=>speak(w.es);document.querySelectorAll("[data-listen]").forEach(b=>b.onclick=()=>{const ok=b.dataset.listen===w.es;$("#listenFeedback").innerHTML='<div class="feedback '+(ok?"good":"bad")+'">'+(ok?"Správně!":"Správná odpověď: "+esc(w.es))+'</div>';markWord(w,ok);if(ok)addXP(5);document.querySelectorAll("[data-listen]").forEach(x=>x.disabled=true);});}
 function duoSetup(){$("#view").innerHTML='<div class="lesson-head"><button class="back" data-action="home">‹</button><div class="eyebrow">DUOLINGO REŽIM</div></div><h1>Uč se souběžně.</h1><p class="muted">Vocabia může doplňovat slovíčka a témata, která právě probíráš v Duolingu. Přímé propojení účtu zatím není ověřené, proto po tobě nikdy nechceme heslo.</p><div class="card"><h3>Jaká je tvoje úroveň?</h3><p class="muted">Vyber přibližnou úroveň podle toho, co už zvládáš.</p><select class="field" id="duoLevel"><option>A0–A1</option><option>A2</option><option>B1</option><option>B2</option></select><h3>Co právě studuješ?</h3><input class="field" id="duoUnit" placeholder="Např. jídlo, cestování, přítomný čas" value="'+esc(state.duoUnit)+'"><button class="btn" id="saveDuo">Uložit nastavení</button></div><div class="card"><h3>Chceš začít úplně od začátku?</h3><p class="muted">Krátký test odhadne tvoji výchozí úroveň podle odpovědí.</p><button class="btn outline" data-action="placement">Spustit rozřazovací test</button></div>';$("#duoLevel").value=state.level;$("#saveDuo").onclick=()=>{state.level=$("#duoLevel").value;state.duoUnit=$("#duoUnit").value.trim();save();toast("Nastavení uloženo.");home();};bind();}
 function placement(){const qs=[["hola","ahoj",["dobrou noc","děkuji","na shledanou"]],["la casa","dům",["škola","kniha","pes"]],["comer","jíst",["pít","mluvit","žít"]],["tengo","mám",["jsem","chci","mluvím"]],["ayer","včera",["zítra","dnes","ráno"]],["hablamos","mluvíme",["mluvím","mluví","mluvili"]]];let i=0,score=0;function ask(){if(i>=qs.length){state.level=score<2?"A0–A1":score<4?"A2":"B1";save();$("#view").innerHTML='<div class="empty"><img src="assets/mascot.svg" alt=""><h1>Tvůj orientační výsledek</h1><div class="word-big">'+state.level+'</div><p class="muted">Výsledek je pouze orientační, ne oficiální certifikace CEFR.</p><button class="btn" data-action="duo">Nastavit Duolingo režim</button></div>';bind();return;}const q=qs[i],opts=[q[1],...q[2]].sort(()=>Math.random()-.5);$("#view").innerHTML='<div class="eyebrow">ROZŘAZOVACÍ TEST</div><div class="progress-track"><div class="progress-fill" style="width:'+i/qs.length*100+'%"></div></div><p class="muted">'+(i+1)+' / '+qs.length+'</p><div class="question">Co znamená „'+q[0]+'“?</div><div class="answer-list">'+opts.map(o=>'<button class="answer" data-place="'+esc(o)+'">'+esc(o)+'</button>').join("")+'</div>';document.querySelectorAll("[data-place]").forEach(b=>b.onclick=()=>{if(b.dataset.place===q[1])score++;i++;ask();});}ask();}
-function bind(){document.querySelectorAll("[data-action]").forEach(b=>b.addEventListener("click",()=>{const a=b.dataset.action;if(a==="flash")flashcards(false);else if(a==="review")flashcards(true);else if(a==="reveal")showFlash(true,false);else if(a==="quiz")startQuiz("practice");else if(a==="write")writeMode();else if(a==="listen")listenMode();else if(a==="practice")setTab("practice");else if(a==="learn")setTab("learn");else if(a==="home")setTab("home");else if(a==="vocab")vocab();else if(a==="grammar")grammarView();else if(a==="duo")duoSetup();else if(a==="placement")placement();else if(a==="exit")setTab("learn");else if(a==="saveName"){state.name=$("#nameField").value.trim()||"Student";save();profile();toast("Jméno uloženo.");}else if(a==="reset"){if(confirm("Opravdu chceš vymazat veškerý pokrok?")){state={...defaults,reviews:{}};save();setTab("home");}}}));document.querySelectorAll("[data-speak]").forEach(b=>b.onclick=()=>speak(b.dataset.speak));document.querySelectorAll("[data-tab-link]").forEach(b=>b.onclick=()=>setTab(b.dataset.tabLink));}
+function bind(){document.querySelectorAll("[data-action]").forEach(b=>b.addEventListener("click",()=>{const a=b.dataset.action;if(a==="flash")flashcards(false);else if(a==="review")flashcards(true);else if(a==="reveal")showFlash(true,false);else if(a==="quiz")startQuiz("practice");else if(a==="write")writeMode();else if(a==="listen")listenMode();else if(a==="practice")setTab("practice");else if(a==="learn")setTab("learn");else if(a==="home")setTab("home");else if(a==="vocab")vocab();else if(a==="courses")coursesView();else if(a==="grammar")grammarView();else if(a==="duo")duoSetup();else if(a==="placement")placement();else if(a==="exit")setTab("learn");else if(a==="saveName"){state.name=$("#nameField").value.trim()||"Student";save();profile();toast("Jméno uloženo.");}else if(a==="reset"){if(confirm("Opravdu chceš vymazat veškerý pokrok?")){state={...defaults,reviews:{}};save();setTab("home");}}}));document.querySelectorAll("[data-speak]").forEach(b=>b.onclick=()=>speak(b.dataset.speak));document.querySelectorAll("[data-tab-link]").forEach(b=>b.onclick=()=>setTab(b.dataset.tabLink));}
 document.querySelectorAll(".nav-btn").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
 $(".brand").addEventListener("click",e=>{e.preventDefault();setTab("home");});
 if("serviceWorker"in navigator&&location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
