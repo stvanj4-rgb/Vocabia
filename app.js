@@ -23,9 +23,9 @@ const grammar=[
 {title:"Množné číslo",body:"Slova zakončená samohláskou obvykle tvoří množné číslo přidáním -s. Slova zakončená souhláskou obvykle přidávají -es.",examples:["casa → casas","libro → libros","papel → papeles"]},
 {title:"Přítomný čas pravidelných sloves",body:"Slovesa se dělí podle infinitivní koncovky na -ar, -er a -ir. Každá skupina má v přítomném čase vlastní sadu koncovek.",examples:["hablar: hablo, hablas, habla","comer: como, comes, come","vivir: vivo, vives, vive"]}
 ];
-const defaults={xp:0,known:[],done:[],daily:0,name:"Student",goal:20,streak:0,lastDay:""};
+const defaults={xp:0,known:[],done:[],daily:0,dailyDate:"",name:"Student",goal:20,streak:0,lastDay:""};
 let state;try{state=Object.assign({},defaults,JSON.parse(localStorage.getItem("vocabia-state")||"{}"));}catch(e){state=Object.assign({},defaults);}
-let activeQuestion=null,selected=null,answered=false;
+const todayKey=new Date().toISOString().slice(0,10);if(state.dailyDate!==todayKey){state.daily=0;state.dailyDate=todayKey;}\nlet activeQuestion=null,selected=null,answered=false;
 function save(){localStorage.setItem("vocabia-state",JSON.stringify(state));$("#xp").textContent=state.xp;$("#streak").textContent=state.streak;}
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200);}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
