@@ -16,12 +16,12 @@ Vocabia je především jednoduchá aplikace na učení a opakování španělsk
 - procvičování výběrem překladu, psaním a poslechem
 - základní gramatické přehledy
 - orientační vstupní test a nastavení úrovně
-- Duolingo režim pro ruční nastavení úrovně a aktuálního tématu
+- rozšířený ruční Duolingo plán: kurz/sekce/jednotka, téma a úroveň; tematicky filtrované procvičování s prioritou nových a splatných slov
 - XP, denní cíle, série a lokální ukládání pokroku
 - PWA manifest a offline cache
 
 ## Duolingo
-Aplikace aktuálně neprovádí přímou synchronizaci s účtem Duolingo. Uživatel může bezpečně nastavit svou přibližnou úroveň a právě studované téma. Vocabia nikdy nepožaduje heslo k Duolingu. Případná přímá integrace musí být založena na oficiální a bezpečné možnosti.
+Aplikace aktuálně neprovádí přímou synchronizaci s účtem Duolingo. Uživatel může ručně zaznamenat kurz, sekci, jednotku, právě probírané téma a úroveň. Vocabia podle výběru připraví vlastní tematickou sadu, upřednostní dosud neprocvičená a splatná slovíčka a uloží pokrok lokálně. Vocabia nikdy nepožaduje heslo k Duolingu. Jde o ruční studijní plán, nikoli automatickou synchronizaci nebo přístup k účtu Duolingo. Případná přímá integrace musí být založena na oficiální a bezpečné možnosti.
 
 ## Spuštění
 Otevři aplikaci přes HTTPS hosting nebo lokální webový server. Pro instalaci na Androidu otevři web v Chrome a použij nabídku **Instalovat aplikaci / Přidat na plochu**.
