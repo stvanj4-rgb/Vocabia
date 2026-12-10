@@ -1,30 +1,39 @@
-# Jazyková kontrola slovní zásoby Vocabia
+# Kontrola a rozšíření slovní zásoby Vocabie
 
-## Rozsah této verze
-- 160 jedinečných záznamů na úrovni převážně A1.
-- Každý záznam má španělský výraz, český význam, slovní druh nebo gramatickou poznámku a kontextovou větu s českým překladem.
-- U podstatných jmen je tam, kde je to vhodné, uveden rod a množné číslo.
-- U přídavných jmen jsou uvedeny tvary pro rod a číslo, pokud se mění.
-- Regionální výrazy jsou označené (např. *zumo* a *patata* ve Španělsku).
-- Duplicitní hesla byla odstraněna.
+Aktualizováno: 10. 12. 2026
 
-## Jazyková pravidla použitá při kontrole
-- Výslovné výjimky *el mapa*, *la mano* a *la foto* připomínají, že samotná koncovka podstatného jména rod neurčuje.
-- Podstatná jména se učí společně se členem; koncovky -o a -a jsou pouze vodítka, ne absolutní pravidla.
-- Členy a přídavná jména se shodují v rodě a čísle.
-- Množné číslo obvykle tvoří -s po samohlásce a -es po souhlásce; slova na -z mění z na c před -es.
-- U slova *agua* je vysvětlen ženský rod a zvláštní použití *el* v jednotném čísle před podstatným jménem (*el agua fría*, ale *las aguas*).
-- Rozlišují se základní použití sloves *ser* a *estar*, konstrukce *gustar* a nepravidelná slovesa.
-- Vysvětlení regionálních rozdílů nezaměňují varianty Španělska a Latinské Ameriky za chyby.
+## Rozsah
+- Původní základní slovník: 160 hesel.
+- Nově přidaná tematická slovní zásoba: 85 hesel.
+- Celkem: 245 hesel.
+- Slovní zásoba je rozdělená do tematických lekcí A1–A2.
 
-## Referenční rámec
-- Universitat Autònoma de Barcelona, osnovy začátečnické úrovně španělštiny: https://www.uab.cat/Document/805/456/Primer%20nivel%20Espanol%2C3.pdf
-- Real Academia Española / ASALE, Diccionario de la lengua española: https://dle.rae.es/
-- Real Academia Española / ASALE, Diccionario panhispánico de dudas: https://www.rae.es/dpd
-- National Centre for Excellence for Language Pedagogy, Spanish grammatical terminology: https://resources.ncelp.org/concern/resources/kp78gg74w-Handout2_Spanish_Recommended_grammatical_terminology_Updated_050520.pdf
+## Tematické okruhy
+- Moje okolí: 12 slov.
+- Jídlo a restaurace: 12 slov.
+- Domov a domácnost: 10 slov.
+- Každodenní život: 8 slov.
+- Škola a práce: 10 slov.
+- Tělo a zdraví: 10 slov.
+- Volný čas a sport: 8 slov.
+- Počasí a příroda: 7 slov.
+- Cestování: 8 slov.
 
-## Omezení a další kontrola
-Tato revize je pečlivá redakční a gramatická kontrola základního kurátorského seznamu, nikoli certifikace rodilým mluvčím ani úplná lexikografická verifikace každého významu proti všem regionálním slovníkům. Před vydáním rozsáhlého kurzu je vhodná závěrečná kontrola španělským lektorem/rodilým mluvčím. U dalších sad se mají významy, příklady, členy, přízvuky a regionální štítky kontrolovat stejným postupem.
+Počty tematických lekcí zahrnují nově označená starší hesla i nově přidaná hesla; některá původní slova se proto objevují ve stejném tematickém okruhu jako nová slovní zásoba.
 
-## Výukové pravidlo
-Slovo se v aplikaci neoznačí jako zvládnuté po jediném správném kliknutí. Je potřeba několik úspěšných vybavení v opakování; chyba vrací slovo do nejbližšího opakování.
+## Metodika
+Výběr témat a komunikačních situací vychází z úrovní A1–A2 a tematických inventářů Plan Curricular del Instituto Cervantes. Cílem je praktická slovní zásoba pro běžné situace, nikoli mechanické kopírování cizí aplikace nebo jejího chráněného obsahu.
+
+- Instituto Cervantes – Plan Curricular, přehled úrovní A1–A2: https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/indice.htm
+- Instituto Cervantes – glosář lexika A1–A2: https://cvc.cervantes.es/ensenanza/biblioteca_ele/ele_canon/cap3_2_7.htm
+- Instituto Cervantes – popis úrovní A1 a A2: https://pro.cervantes.es/es/web/localizaciontest20261116/aprender-espanol
+
+## Kontrolní zásady
+- Podstatná jména se učí se členem a údajem o rodu; kde je vhodné, je uvedeno množné číslo.
+- Příkladové věty používají běžné a srozumitelné konstrukce odpovídající začátečnické úrovni.
+- U sloves jsou uváděny infinitivy a důležité nepravidelnosti nebo zvratnost, pokud jsou relevantní.
+- Regionální varianty mají být označovány, nikoli prezentovány jako jediná správná možnost.
+- Duplicity se při přidávání kontrolují podle španělského hesla bez rozlišení velikosti písmen.
+
+## Omezení
+Jde o redakční kontrolu obsahu a struktury, nikoli o certifikaci rodilým mluvčím ani úplnou lexikografickou kontrolu každého hesla. Automatické jazykové testy ověřují strukturu, duplicity a úplnost polí, ne přirozenost každé věty. Před rozsáhlým komerčním kurzem doporučujeme kontrolu španělským lektorem nebo rodilým mluvčím.
