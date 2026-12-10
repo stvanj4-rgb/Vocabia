@@ -1,167 +1,1262 @@
 const $=s=>document.querySelector(s);
 const words=[
-{es:"hola",cs:"ahoj",type:"pozdrav",example:"¡Hola, Ana!",translation:"Ahoj, Ano!",level:"A1"},
-{es:"buenos días",cs:"dobré ráno",type:"pozdrav",example:"Buenos días, señor.",translation:"Dobré ráno, pane.",level:"A1"},
-{es:"buenas tardes",cs:"dobré odpoledne / večer",type:"pozdrav",example:"Buenas tardes, Marta.",translation:"Dobrý večer, Marto.",level:"A1"},
-{es:"buenas noches",cs:"dobrou noc / dobrý večer",type:"pozdrav",example:"Buenas noches. Hasta mañana.",translation:"Dobrou noc. Uvidíme se zítra.",level:"A1"},
-{es:"adiós",cs:"na shledanou",type:"pozdrav",example:"¡Adiós y hasta luego!",translation:"Na shledanou a zatím!",level:"A1"},
-{es:"hasta luego",cs:"zatím / na shledanou",type:"pozdrav",example:"Hasta luego, Pablo.",translation:"Zatím, Pable.",level:"A1"},
-{es:"por favor",cs:"prosím",type:"zdvořilost",example:"Un té, por favor.",translation:"Jeden čaj, prosím.",level:"A1"},
-{es:"gracias",cs:"děkuji",type:"zdvořilost",example:"Muchas gracias.",translation:"Moc děkuji.",level:"A1"},
-{es:"de nada",cs:"není zač",type:"zdvořilost",example:"— Gracias. — De nada.",translation:"— Děkuji. — Není zač.",level:"A1"},
-{es:"perdón",cs:"promiňte / promiň",type:"zdvořilost",example:"Perdón, ¿dónde está el baño?",translation:"Promiňte, kde je toaleta?",level:"A1"},
-{es:"sí",cs:"ano",type:"základní slovo",example:"Sí, entiendo.",translation:"Ano, rozumím.",level:"A1"},
-{es:"no",cs:"ne",type:"základní slovo",example:"No, gracias.",translation:"Ne, děkuji.",level:"A1"},
-{es:"el agua",cs:"voda",type:"podstatné jméno · ženský rod · množné číslo: las aguas · zvláštní člen el v jednotném čísle",example:"Quiero agua, por favor.",translation:"Chci vodu, prosím.",level:"A1"},
-{es:"el café",cs:"káva",type:"podstatné jméno · mužský rod · množné číslo: los cafés",example:"Tomo café por la mañana.",translation:"Ráno piju kávu.",level:"A1"},
-{es:"la leche",cs:"mléko",type:"podstatné jméno · ženský rod · množné číslo: las leches",example:"La leche está fría.",translation:"Mléko je studené.",level:"A1"},
-{es:"el pan",cs:"chléb",type:"podstatné jméno · mužský rod · množné číslo: los panes",example:"Compro pan.",translation:"Kupuji chléb.",level:"A1"},
-{es:"la manzana",cs:"jablko",type:"podstatné jméno · ženský rod · množné číslo: las manzanas",example:"Como una manzana.",translation:"Jím jablko.",level:"A1"},
-{es:"la casa",cs:"dům",type:"podstatné jméno · ženský rod · množné číslo: las casas",example:"Mi casa es pequeña.",translation:"Můj dům je malý.",level:"A1"},
-{es:"el libro",cs:"kniha",type:"podstatné jméno · mužský rod · množné číslo: los libros",example:"Leo un libro.",translation:"Čtu knihu.",level:"A1"},
-{es:"el perro",cs:"pes",type:"podstatné jméno · mužský rod · množné číslo: los perros",example:"El perro es pequeño.",translation:"Pes je malý.",level:"A1"},
-{es:"el gato",cs:"kočka",type:"podstatné jméno · mužský rod · množné číslo: los gatos",example:"Tengo un gato.",translation:"Mám kočku.",level:"A1"},
-{es:"la familia",cs:"rodina",type:"podstatné jméno · ženský rod · množné číslo: las familias",example:"Mi familia es grande.",translation:"Moje rodina je velká.",level:"A1"},
-{es:"el amigo",cs:"kamarád",type:"podstatné jméno · mužský rod · množné číslo: los amigos",example:"Luis es mi amigo.",translation:"Luis je můj kamarád.",level:"A1"},
-{es:"la escuela",cs:"škola",type:"podstatné jméno · ženský rod · množné číslo: las escuelas",example:"Voy a la escuela.",translation:"Jdu do školy.",level:"A1"},
-{es:"el día",cs:"den",type:"podstatné jméno · mužský rod · množné číslo: los días",example:"Hoy es un buen día.",translation:"Dnes je dobrý den.",level:"A1"},
-{es:"la noche",cs:"noc",type:"podstatné jméno · ženský rod · množné číslo: las noches",example:"Buenas noches.",translation:"Dobrou noc.",level:"A1"},
-{es:"comer",cs:"jíst",type:"sloveso",example:"Me gusta comer fruta.",translation:"Rád/a jím ovoce.",level:"A1"},
-{es:"beber",cs:"pít",type:"sloveso",example:"Quiero beber agua.",translation:"Chci pít vodu.",level:"A1"},
-{es:"hablar",cs:"mluvit",type:"sloveso",example:"Hablo un poco de español.",translation:"Mluvím trochu španělsky.",level:"A1"},
-{es:"vivir",cs:"žít / bydlet",type:"sloveso",example:"Vivo en España.",translation:"Žiji ve Španělsku.",level:"A1"},
-{es:"tener",cs:"mít",type:"nepravidelné sloveso",example:"Tengo un hermano.",translation:"Mám bratra.",level:"A1"},
-{es:"ser",cs:"být (trvalá vlastnost / identita)",type:"nepravidelné sloveso",example:"Soy estudiante.",translation:"Jsem student.",level:"A1"},
-{es:"estar",cs:"být (stav / poloha)",type:"nepravidelné sloveso",example:"Estoy en casa.",translation:"Jsem doma.",level:"A1"},
-{es:"querer",cs:"chtít / mít rád",type:"sloveso",example:"Quiero aprender español.",translation:"Chci se učit španělsky.",level:"A1"},
-{es:"grande",cs:"velký",type:"přídavné jméno",example:"La casa es grande.",translation:"Dům je velký.",level:"A1"},
-{es:"pequeño",cs:"malý",type:"přídavné jméno",example:"El perro es pequeño.",translation:"Pes je malý.",level:"A1"},
-{es:"bueno",cs:"dobrý",type:"přídavné jméno",example:"Es un buen libro.",translation:"Je to dobrá kniha.",level:"A1"},
-{es:"nuevo",cs:"nový",type:"přídavné jméno",example:"Tengo un teléfono nuevo.",translation:"Mám nový telefon.",level:"A1"},
-{es:"hoy",cs:"dnes",type:"časové slovo",example:"Hoy estudio español.",translation:"Dnes se učím španělsky.",level:"A1"},
-{es:"mañana",cs:"zítra / ráno",type:"časové slovo",example:"Hasta mañana.",translation:"Uvidíme se zítra.",level:"A1"}
-,
-{es:"el hombre",cs:"muž",type:"podstatné jméno · mužský rod · množné číslo: los hombres",example:"El hombre trabaja aquí.",translation:"Ten muž pracuje tady.",level:"A1"},
-{es:"la mujer",cs:"žena",type:"podstatné jméno · ženský rod · množné číslo: las mujeres",example:"La mujer habla español.",translation:"Ta žena mluví španělsky.",level:"A1"},
-{es:"el niño",cs:"chlapec / dítě",type:"podstatné jméno · mužský rod · množné číslo: los niños",example:"El niño juega en el parque.",translation:"Chlapec si hraje v parku.",level:"A1"},
-{es:"la niña",cs:"dívka",type:"podstatné jméno · ženský rod · množné číslo: las niñas",example:"La niña lee un cuento.",translation:"Dívka čte pohádku.",level:"A1"},
-{es:"la madre",cs:"matka",type:"podstatné jméno · ženský rod · množné číslo: las madres",example:"Mi madre está en casa.",translation:"Moje matka je doma.",level:"A1"},
-{es:"el padre",cs:"otec",type:"podstatné jméno · mužský rod · množné číslo: los padres",example:"Mi padre trabaja mucho.",translation:"Můj otec hodně pracuje.",level:"A1"},
-{es:"el hermano",cs:"bratr",type:"podstatné jméno · mužský rod · množné číslo: los hermanos",example:"Tengo un hermano.",translation:"Mám bratra.",level:"A1"},
-{es:"la hermana",cs:"sestra",type:"podstatné jméno · ženský rod · množné číslo: las hermanas",example:"Mi hermana estudia.",translation:"Moje sestra studuje.",level:"A1"},
-{es:"el hijo",cs:"syn",type:"podstatné jméno · mužský rod · množné číslo: los hijos",example:"Su hijo tiene diez años.",translation:"Jejich syn má deset let.",level:"A1"},
-{es:"la hija",cs:"dcera",type:"podstatné jméno · ženský rod · množné číslo: las hijas",example:"Su hija vive en Madrid.",translation:"Jejich dcera žije v Madridu.",level:"A1"},
-{es:"el abuelo",cs:"dědeček",type:"podstatné jméno · mužský rod · množné číslo: los abuelos",example:"Mi abuelo cuenta historias.",translation:"Můj dědeček vypráví příběhy.",level:"A1"},
-{es:"la abuela",cs:"babička",type:"podstatné jméno · ženský rod · množné číslo: las abuelas",example:"Mi abuela cocina muy bien.",translation:"Moje babička velmi dobře vaří.",level:"A1"},
-{es:"el profesor",cs:"učitel",type:"podstatné jméno · mužský rod · množné číslo: los profesores",example:"El profesor explica la lección.",translation:"Učitel vysvětluje lekci.",level:"A1"},
-{es:"la profesora",cs:"učitelka",type:"podstatné jméno · ženský rod · množné číslo: las profesoras",example:"La profesora habla despacio.",translation:"Učitelka mluví pomalu.",level:"A1"},
-{es:"el estudiante",cs:"student",type:"podstatné jméno · mužský rod · množné číslo: los estudiantes",example:"El estudiante aprende español.",translation:"Student se učí španělsky.",level:"A1"},
-{es:"la estudiante",cs:"studentka",type:"podstatné jméno · ženský rod · množné číslo: las estudiantes",example:"La estudiante tiene un libro.",translation:"Studentka má knihu.",level:"A1"},
-{es:"la mesa",cs:"stůl",type:"podstatné jméno · ženský rod · množné číslo: las mesas",example:"El libro está sobre la mesa.",translation:"Kniha je na stole.",level:"A1"},
-{es:"la silla",cs:"židle",type:"podstatné jméno · ženský rod · množné číslo: las sillas",example:"La silla es cómoda.",translation:"Židle je pohodlná.",level:"A1"},
-{es:"la puerta",cs:"dveře",type:"podstatné jméno · ženský rod · množné číslo: las puertas",example:"La puerta está abierta.",translation:"Dveře jsou otevřené.",level:"A1"},
-{es:"la ventana",cs:"okno",type:"podstatné jméno · ženský rod · množné číslo: las ventanas",example:"Abro la ventana.",translation:"Otevírám okno.",level:"A1"},
-{es:"la habitación",cs:"pokoj",type:"podstatné jméno · ženský rod · množné číslo: las habitaciones",example:"Mi habitación es pequeña.",translation:"Můj pokoj je malý.",level:"A1"},
-{es:"la cocina",cs:"kuchyně",type:"podstatné jméno · ženský rod · množné číslo: las cocinas",example:"La cocina está limpia.",translation:"Kuchyně je čistá.",level:"A1"},
-{es:"el baño",cs:"koupelna / toaleta",type:"podstatné jméno · mužský rod · množné číslo: los baños",example:"¿Dónde está el baño?",translation:"Kde je toaleta?",level:"A1"},
-{es:"la ciudad",cs:"město",type:"podstatné jméno · ženský rod · množné číslo: las ciudades",example:"Madrid es una ciudad grande.",translation:"Madrid je velké město.",level:"A1"},
-{es:"el pueblo",cs:"vesnice / městečko",type:"podstatné jméno · mužský rod · množné číslo: los pueblos",example:"Vivo en un pueblo pequeño.",translation:"Bydlím v malé vesnici.",level:"A1"},
-{es:"la calle",cs:"ulice",type:"podstatné jméno · ženský rod · množné číslo: las calles",example:"La calle es muy larga.",translation:"Ulice je velmi dlouhá.",level:"A1"},
-{es:"la tienda",cs:"obchod",type:"podstatné jméno · ženský rod · množné číslo: las tiendas",example:"La tienda abre a las nueve.",translation:"Obchod otevírá v devět.",level:"A1"},
-{es:"el supermercado",cs:"supermarket",type:"podstatné jméno · mužský rod · množné číslo: los supermercados",example:"Voy al supermercado.",translation:"Jdu do supermarketu.",level:"A1"},
-{es:"el restaurante",cs:"restaurace",type:"podstatné jméno · mužský rod · množné číslo: los restaurantes",example:"Comemos en un restaurante.",translation:"Jíme v restauraci.",level:"A1"},
-{es:"la estación",cs:"stanice / nádraží",type:"podstatné jméno · ženský rod · množné číslo: las estaciones",example:"La estación está cerca.",translation:"Nádraží je blízko.",level:"A1"},
-{es:"el autobús",cs:"autobus",type:"podstatné jméno · mužský rod · množné číslo: los autobuses",example:"El autobús llega tarde.",translation:"Autobus přijíždí pozdě.",level:"A1"},
-{es:"el tren",cs:"vlak",type:"podstatné jméno · mužský rod · množné číslo: los trenes",example:"El tren sale a las ocho.",translation:"Vlak odjíždí v osm.",level:"A1"},
-{es:"el coche",cs:"auto",type:"podstatné jméno · mužský rod · množné číslo: los coches",example:"Mi coche es rojo.",translation:"Moje auto je červené.",level:"A1"},
-{es:"la bicicleta",cs:"jízdní kolo",type:"podstatné jméno · ženský rod · množné číslo: las bicicletas",example:"Voy al trabajo en bicicleta.",translation:"Jedu do práce na kole.",level:"A1"},
-{es:"el aeropuerto",cs:"letiště",type:"podstatné jméno · mužský rod · množné číslo: los aeropuertos",example:"El aeropuerto está lejos.",translation:"Letiště je daleko.",level:"A1"},
-{es:"el billete",cs:"jízdenka / lístek (Španělsko)",type:"podstatné jméno · mužský rod · množné číslo: los billetes",example:"Necesito un billete de tren.",translation:"Potřebuji jízdenku na vlak.",level:"A1"},
-{es:"el dinero",cs:"peníze",type:"podstatné jméno · mužský rod · obvykle jednotné číslo",example:"No tengo mucho dinero.",translation:"Nemám mnoho peněz.",level:"A1"},
-{es:"el precio",cs:"cena",type:"podstatné jméno · mužský rod · množné číslo: los precios",example:"¿Cuál es el precio?",translation:"Jaká je cena?",level:"A1"},
-{es:"la comida",cs:"jídlo / pokrm",type:"podstatné jméno · ženský rod · množné číslo: las comidas",example:"La comida está muy buena.",translation:"Jídlo je velmi dobré.",level:"A1"},
-{es:"el desayuno",cs:"snídaně",type:"podstatné jméno · mužský rod · množné číslo: los desayunos",example:"El desayuno está listo.",translation:"Snídaně je připravená.",level:"A1"},
-{es:"la cena",cs:"večeře",type:"podstatné jméno · ženský rod · množné číslo: las cenas",example:"La cena es a las ocho.",translation:"Večeře je v osm.",level:"A1"},
-{es:"el arroz",cs:"rýže",type:"podstatné jméno · mužský rod · obvykle jednotné číslo",example:"Quiero arroz con verduras.",translation:"Chci rýži se zeleninou.",level:"A1"},
-{es:"el queso",cs:"sýr",type:"podstatné jméno · mužský rod · množné číslo: los quesos",example:"Me gusta el queso.",translation:"Mám rád/a sýr.",level:"A1"},
-{es:"el huevo",cs:"vejce",type:"podstatné jméno · mužský rod · množné číslo: los huevos",example:"Como un huevo para desayunar.",translation:"Snídám jedno vejce.",level:"A1"},
-{es:"la fruta",cs:"ovoce",type:"podstatné jméno · ženský rod · množné číslo: las frutas",example:"Como fruta todos los días.",translation:"Jím ovoce každý den.",level:"A1"},
-{es:"la verdura",cs:"zelenina",type:"podstatné jméno · ženský rod · množné číslo: las verduras",example:"Compro verduras frescas.",translation:"Kupuji čerstvou zeleninu.",level:"A1"},
-{es:"el pollo",cs:"kuře / kuřecí maso",type:"podstatné jméno · mužský rod · množné číslo: los pollos",example:"Hoy comemos pollo.",translation:"Dnes jíme kuře.",level:"A1"},
-{es:"el pescado",cs:"ryba / rybí maso",type:"podstatné jméno · mužský rod · množné číslo: los pescados",example:"El pescado está fresco.",translation:"Ryba je čerstvá.",level:"A1"},
-{es:"la carne",cs:"maso",type:"podstatné jméno · ženský rod · obvykle jednotné číslo",example:"No como carne.",translation:"Nejím maso.",level:"A1"},
-{es:"el zumo",cs:"džus (Španělsko)",type:"podstatné jméno · mužský rod · množné číslo: los zumos",example:"Quiero un zumo de naranja.",translation:"Chci pomerančový džus.",level:"A1"},
-{es:"el agua mineral",cs:"minerální voda",type:"podstatné jméno · ženský rod · množné číslo: las aguas minerales",example:"Una botella de agua mineral, por favor.",translation:"Jednu láhev minerální vody, prosím.",level:"A1"},
-{es:"la naranja",cs:"pomeranč",type:"podstatné jméno · ženský rod · množné číslo: las naranjas",example:"La naranja es dulce.",translation:"Pomeranč je sladký.",level:"A1"},
-{es:"el plátano",cs:"banán",type:"podstatné jméno · mužský rod · množné číslo: los plátanos",example:"Como un plátano.",translation:"Jím banán.",level:"A1"},
-{es:"el tomate",cs:"rajče",type:"podstatné jméno · mužský rod · množné číslo: los tomates",example:"El tomate está rojo.",translation:"Rajče je červené.",level:"A1"},
-{es:"la patata",cs:"brambora (Španělsko)",type:"podstatné jméno · ženský rod · množné číslo: las patatas",example:"Quiero patatas, por favor.",translation:"Chci brambory, prosím.",level:"A1"},
-{es:"el agua",cs:"voda",type:"podstatné jméno · ženský rod · množné číslo: las aguas",example:"El agua está fría.",translation:"Voda je studená.",level:"A1"},
-{es:"el tiempo",cs:"čas / počasí",type:"podstatné jméno · mužský rod · množné číslo: los tiempos",example:"No tengo tiempo hoy.",translation:"Dnes nemám čas.",level:"A1"},
-{es:"la semana",cs:"týden",type:"podstatné jméno · ženský rod · množné číslo: las semanas",example:"Trabajo cinco días a la semana.",translation:"Pracuji pět dní v týdnu.",level:"A1"},
-{es:"el mes",cs:"měsíc",type:"podstatné jméno · mužský rod · množné číslo: los meses",example:"Este mes estudio mucho.",translation:"Tento měsíc se hodně učím.",level:"A1"},
-{es:"el año",cs:"rok",type:"podstatné jméno · mužský rod · množné číslo: los años",example:"Tengo veinte años.",translation:"Je mi dvacet let.",level:"A1"},
-{es:"la mañana",cs:"ráno / dopoledne",type:"podstatné jméno · ženský rod · množné číslo: las mañanas",example:"Estudio por la mañana.",translation:"Učím se ráno.",level:"A1"},
-{es:"la tarde",cs:"odpoledne / podvečer",type:"podstatné jméno · ženský rod · množné číslo: las tardes",example:"Trabajo por la tarde.",translation:"Pracuji odpoledne.",level:"A1"},
-{es:"ahora",cs:"teď",type:"příslovce času",example:"No puedo hablar ahora.",translation:"Teď nemohu mluvit.",level:"A1"},
-{es:"después",cs:"potom / později",type:"příslovce času",example:"Después voy a casa.",translation:"Potom jdu domů.",level:"A1"},
-{es:"siempre",cs:"vždycky",type:"příslovce četnosti",example:"Siempre desayuno en casa.",translation:"Vždycky snídám doma.",level:"A1"},
-{es:"a veces",cs:"někdy / občas",type:"příslovečné spojení",example:"A veces voy al cine.",translation:"Někdy chodím do kina.",level:"A1"},
-{es:"nunca",cs:"nikdy",type:"příslovce četnosti",example:"Nunca bebo café por la noche.",translation:"Nikdy nepiji kávu večer.",level:"A1"},
-{es:"aquí",cs:"tady",type:"příslovce místa",example:"Estoy aquí.",translation:"Jsem tady.",level:"A1"},
-{es:"allí",cs:"tam",type:"příslovce místa",example:"El libro está allí.",translation:"Kniha je tam.",level:"A1"},
-{es:"cerca",cs:"blízko",type:"příslovce místa",example:"La escuela está cerca.",translation:"Škola je blízko.",level:"A1"},
-{es:"lejos",cs:"daleko",type:"příslovce místa",example:"El aeropuerto está lejos.",translation:"Letiště je daleko.",level:"A1"},
-{es:"gracias por",cs:"děkuji za",type:"užitečné spojení",example:"Gracias por tu ayuda.",translation:"Děkuji za tvoji pomoc.",level:"A1"},
-{es:"¿Cuánto cuesta?",cs:"Kolik to stojí?",type:"užitečná otázka",example:"¿Cuánto cuesta este libro?",translation:"Kolik stojí tato kniha?",level:"A1"},
-{es:"¿Dónde está…?",cs:"Kde je…?",type:"užitečná otázka",example:"¿Dónde está la estación?",translation:"Kde je nádraží?",level:"A1"},
-{es:"No entiendo.",cs:"Nerozumím.",type:"užitečná fráze",example:"Perdón, no entiendo.",translation:"Promiňte, nerozumím.",level:"A1"},
-{es:"¿Puede repetir?",cs:"Můžete to zopakovat?",type:"zdvořilá otázka",example:"¿Puede repetir, por favor?",translation:"Můžete to prosím zopakovat?",level:"A1"},
-{es:"hablar",cs:"mluvit",type:"sloveso · -ar",example:"Hablo checo y estudio español.",translation:"Mluvím česky a učím se španělsky.",level:"A1"},
-{es:"estudiar",cs:"studovat / učit se",type:"sloveso · -ar",example:"Estudio español cada día.",translation:"Každý den se učím španělsky.",level:"A1"},
-{es:"trabajar",cs:"pracovat",type:"sloveso · -ar",example:"Trabajo de lunes a viernes.",translation:"Pracuji od pondělí do pátku.",level:"A1"},
-{es:"comprar",cs:"kupovat",type:"sloveso · -ar",example:"Compro fruta en el mercado.",translation:"Kupuji ovoce na trhu.",level:"A1"},
-{es:"escuchar",cs:"poslouchat",type:"sloveso · -ar",example:"Escucho música en casa.",translation:"Doma poslouchám hudbu.",level:"A1"},
-{es:"mirar",cs:"dívat se",type:"sloveso · -ar",example:"Miro una película.",translation:"Dívám se na film.",level:"A1"},
-{es:"caminar",cs:"chodit / procházet se",type:"sloveso · -ar",example:"Camino al colegio.",translation:"Chodím pěšky do školy.",level:"A1"},
-{es:"necesitar",cs:"potřebovat",type:"sloveso · -ar",example:"Necesito ayuda.",translation:"Potřebuji pomoc.",level:"A1"},
-{es:"aprender",cs:"učit se / naučit se",type:"sloveso · -er",example:"Quiero aprender español.",translation:"Chci se naučit španělsky.",level:"A1"},
-{es:"leer",cs:"číst",type:"sloveso · -er",example:"Leo un libro por la noche.",translation:"Večer čtu knihu.",level:"A1"},
-{es:"escribir",cs:"psát",type:"sloveso · -ir",example:"Escribo un mensaje.",translation:"Píšu zprávu.",level:"A1"},
-{es:"abrir",cs:"otevřít / otevírat",type:"sloveso · -ir",example:"Abro la puerta.",translation:"Otevírám dveře.",level:"A1"},
-{es:"vivir",cs:"žít / bydlet",type:"sloveso · -ir",example:"Vivo en la República Checa.",translation:"Bydlím v České republice.",level:"A1"},
-{es:"ir",cs:"jít / jet",type:"nepravidelné sloveso",example:"Voy a la escuela en autobús.",translation:"Jezdím do školy autobusem.",level:"A1"},
-{es:"hacer",cs:"dělat",type:"nepravidelné sloveso",example:"Hago los deberes por la tarde.",translation:"Odpoledne dělám domácí úkoly.",level:"A1"},
-{es:"poder",cs:"moci / umět",type:"nepravidelné sloveso",example:"¿Puedes ayudarme?",translation:"Můžeš mi pomoct?",level:"A1"},
-{es:"venir",cs:"přijít / přijet",type:"nepravidelné sloveso",example:"¿Vienes conmigo?",translation:"Půjdeš se mnou?",level:"A1"},
-{es:"gustar",cs:"líbit se / chutnat",type:"sloveso s nepřímým předmětem",example:"Me gusta la música.",translation:"Líbí se mi hudba.",level:"A1"},
-{es:"tener que",cs:"muset",type:"slovesné spojení + infinitiv",example:"Tengo que estudiar.",translation:"Musím se učit.",level:"A1"},
-{es:"alto",cs:"vysoký",type:"přídavné jméno · alto/alta · množné číslo altos/altas",example:"El edificio es alto.",translation:"Budova je vysoká.",level:"A1"},
-{es:"bajo",cs:"nízký / malý vzrůstem",type:"přídavné jméno · bajo/baja · množné číslo bajos/bajas",example:"La mesa es baja.",translation:"Stůl je nízký.",level:"A1"},
-{es:"bonito",cs:"hezký",type:"přídavné jméno · bonito/bonita · množné číslo bonitos/bonitas",example:"Es una ciudad bonita.",translation:"Je to hezké město.",level:"A1"},
-{es:"fácil",cs:"snadný",type:"přídavné jméno · stejné pro oba rody · množné číslo fáciles",example:"El ejercicio es fácil.",translation:"Cvičení je snadné.",level:"A1"},
-{es:"difícil",cs:"obtížný",type:"přídavné jméno · stejné pro oba rody · množné číslo difíciles",example:"El español no es difícil.",translation:"Španělština není obtížná.",level:"A1"},
-{es:"caliente",cs:"horký / teplý",type:"přídavné jméno · caliente/caliente · množné číslo calientes",example:"El café está caliente.",translation:"Káva je horká.",level:"A1"},
-{es:"frío",cs:"studený",type:"přídavné jméno · frío/fría · množné číslo fríos/frías",example:"El agua está fría.",translation:"Voda je studená.",level:"A1"},
-{es:"rápido",cs:"rychlý",type:"přídavné jméno · rápido/rápida · množné číslo rápidos/rápidas",example:"El tren es rápido.",translation:"Vlak je rychlý.",level:"A1"},
-{es:"lento",cs:"pomalý",type:"přídavné jméno · lento/lenta · množné číslo lentos/lentas",example:"El autobús es lento.",translation:"Autobus je pomalý.",level:"A1"},
-{es:"feliz",cs:"šťastný",type:"přídavné jméno · feliz/feliz · množné číslo felices",example:"Estoy feliz hoy.",translation:"Dnes jsem šťastný/šťastná.",level:"A1"},
-{es:"rojo",cs:"červený",type:"přídavné jméno · rojo/roja · množné číslo rojos/rojas",example:"El coche es rojo.",translation:"Auto je červené.",level:"A1"},
-{es:"azul",cs:"modrý",type:"přídavné jméno · stejné pro oba rody · množné číslo azules",example:"La mochila es azul.",translation:"Batoh je modrý.",level:"A1"},
-{es:"blanco",cs:"bílý",type:"přídavné jméno · blanco/blanca · množné číslo blancos/blancas",example:"La camisa es blanca.",translation:"Košile je bílá.",level:"A1"},
-{es:"negro",cs:"černý",type:"přídavné jméno · negro/negra · množné číslo negros/negras",example:"Los zapatos son negros.",translation:"Boty jsou černé.",level:"A1"},
-{es:"uno",cs:"jedna / jeden (číslo 1)",type:"číslovka",example:"Tengo un hermano y una hermana.",translation:"Mám jednoho bratra a jednu sestru.",level:"A1"},
-{es:"dos",cs:"dva",type:"číslovka",example:"Tengo dos libros.",translation:"Mám dvě knihy.",level:"A1"},
-{es:"tres",cs:"tři",type:"číslovka",example:"Hay tres personas.",translation:"Jsou tam tři lidé.",level:"A1"},
-{es:"cuatro",cs:"čtyři",type:"číslovka",example:"La clase empieza a las cuatro.",translation:"Hodina začíná ve čtyři.",level:"A1"},
-{es:"cinco",cs:"pět",type:"číslovka",example:"Tengo cinco euros.",translation:"Mám pět eur.",level:"A1"},
-{es:"con",cs:"s / se",type:"předložka",example:"Voy con mi amigo.",translation:"Jdu se svým kamarádem.",level:"A1"},
-{es:"sin",cs:"bez",type:"předložka",example:"Café sin azúcar, por favor.",translation:"Kávu bez cukru, prosím.",level:"A1"},
-{es:"para",cs:"pro / k / za účelem",type:"předložka · význam závisí na kontextu",example:"Este regalo es para ti.",translation:"Tento dárek je pro tebe.",level:"A1"},
-{es:"porque",cs:"protože",type:"spojka",example:"Estudio español porque me gusta.",translation:"Učím se španělsky, protože mě baví.",level:"A1"},
-{es:"pero",cs:"ale",type:"spojka",example:"Quiero ir, pero no puedo.",translation:"Chci jít, ale nemohu.",level:"A1"},
-{es:"y",cs:"a",type:"spojka",example:"Tengo un perro y un gato.",translation:"Mám psa a kočku.",level:"A1"}
-];
+  {
+    "es": "hola",
+    "cs": "ahoj",
+    "type": "pozdrav",
+    "example": "¡Hola, Ana!",
+    "translation": "Ahoj, Ano!",
+    "level": "A1"
+  },
+  {
+    "es": "buenos días",
+    "cs": "dobré ráno",
+    "type": "pozdrav",
+    "example": "Buenos días, señor.",
+    "translation": "Dobré ráno, pane.",
+    "level": "A1"
+  },
+  {
+    "es": "buenas tardes",
+    "cs": "dobré odpoledne / večer",
+    "type": "pozdrav",
+    "example": "Buenas tardes, Marta.",
+    "translation": "Dobrý večer, Marto.",
+    "level": "A1"
+  },
+  {
+    "es": "buenas noches",
+    "cs": "dobrou noc / dobrý večer",
+    "type": "pozdrav",
+    "example": "Buenas noches. Hasta mañana.",
+    "translation": "Dobrou noc. Uvidíme se zítra.",
+    "level": "A1"
+  },
+  {
+    "es": "adiós",
+    "cs": "na shledanou",
+    "type": "pozdrav",
+    "example": "¡Adiós y hasta luego!",
+    "translation": "Na shledanou a zatím!",
+    "level": "A1"
+  },
+  {
+    "es": "hasta luego",
+    "cs": "zatím / na shledanou",
+    "type": "pozdrav",
+    "example": "Hasta luego, Pablo.",
+    "translation": "Zatím, Pable.",
+    "level": "A1"
+  },
+  {
+    "es": "por favor",
+    "cs": "prosím",
+    "type": "zdvořilost",
+    "example": "Un té, por favor.",
+    "translation": "Jeden čaj, prosím.",
+    "level": "A1"
+  },
+  {
+    "es": "gracias",
+    "cs": "děkuji",
+    "type": "zdvořilost",
+    "example": "Muchas gracias.",
+    "translation": "Moc děkuji.",
+    "level": "A1"
+  },
+  {
+    "es": "de nada",
+    "cs": "není zač",
+    "type": "zdvořilost",
+    "example": "— Gracias. — De nada.",
+    "translation": "— Děkuji. — Není zač.",
+    "level": "A1"
+  },
+  {
+    "es": "perdón",
+    "cs": "promiňte / promiň",
+    "type": "zdvořilost",
+    "example": "Perdón, ¿dónde está el baño?",
+    "translation": "Promiňte, kde je toaleta?",
+    "level": "A1"
+  },
+  {
+    "es": "sí",
+    "cs": "ano",
+    "type": "základní slovo",
+    "example": "Sí, entiendo.",
+    "translation": "Ano, rozumím.",
+    "level": "A1"
+  },
+  {
+    "es": "no",
+    "cs": "ne",
+    "type": "základní slovo",
+    "example": "No, gracias.",
+    "translation": "Ne, děkuji.",
+    "level": "A1"
+  },
+  {
+    "es": "el agua",
+    "cs": "voda",
+    "type": "podstatné jméno · ženský rod · množné číslo: las aguas · zvláštní člen el v jednotném čísle",
+    "example": "Quiero agua, por favor.",
+    "translation": "Chci vodu, prosím.",
+    "level": "A1"
+  },
+  {
+    "es": "el café",
+    "cs": "káva",
+    "type": "podstatné jméno · mužský rod · množné číslo: los cafés",
+    "example": "Tomo café por la mañana.",
+    "translation": "Ráno piju kávu.",
+    "level": "A1"
+  },
+  {
+    "es": "la leche",
+    "cs": "mléko",
+    "type": "podstatné jméno · ženský rod · množné číslo: las leches",
+    "example": "La leche está fría.",
+    "translation": "Mléko je studené.",
+    "level": "A1"
+  },
+  {
+    "es": "el pan",
+    "cs": "chléb",
+    "type": "podstatné jméno · mužský rod · množné číslo: los panes",
+    "example": "Compro pan.",
+    "translation": "Kupuji chléb.",
+    "level": "A1"
+  },
+  {
+    "es": "la manzana",
+    "cs": "jablko",
+    "type": "podstatné jméno · ženský rod · množné číslo: las manzanas",
+    "example": "Como una manzana.",
+    "translation": "Jím jablko.",
+    "level": "A1"
+  },
+  {
+    "es": "la casa",
+    "cs": "dům",
+    "type": "podstatné jméno · ženský rod · množné číslo: las casas",
+    "example": "Mi casa es pequeña.",
+    "translation": "Můj dům je malý.",
+    "level": "A1"
+  },
+  {
+    "es": "el libro",
+    "cs": "kniha",
+    "type": "podstatné jméno · mužský rod · množné číslo: los libros",
+    "example": "Leo un libro.",
+    "translation": "Čtu knihu.",
+    "level": "A1"
+  },
+  {
+    "es": "el perro",
+    "cs": "pes",
+    "type": "podstatné jméno · mužský rod · množné číslo: los perros",
+    "example": "El perro es pequeño.",
+    "translation": "Pes je malý.",
+    "level": "A1"
+  },
+  {
+    "es": "el gato",
+    "cs": "kočka",
+    "type": "podstatné jméno · mužský rod · množné číslo: los gatos",
+    "example": "Tengo un gato.",
+    "translation": "Mám kočku.",
+    "level": "A1"
+  },
+  {
+    "es": "la familia",
+    "cs": "rodina",
+    "type": "podstatné jméno · ženský rod · množné číslo: las familias",
+    "example": "Mi familia es grande.",
+    "translation": "Moje rodina je velká.",
+    "level": "A1"
+  },
+  {
+    "es": "el amigo",
+    "cs": "kamarád",
+    "type": "podstatné jméno · mužský rod · množné číslo: los amigos",
+    "example": "Luis es mi amigo.",
+    "translation": "Luis je můj kamarád.",
+    "level": "A1"
+  },
+  {
+    "es": "la escuela",
+    "cs": "škola",
+    "type": "podstatné jméno · ženský rod · množné číslo: las escuelas",
+    "example": "Voy a la escuela.",
+    "translation": "Jdu do školy.",
+    "level": "A1"
+  },
+  {
+    "es": "el día",
+    "cs": "den",
+    "type": "podstatné jméno · mužský rod · množné číslo: los días",
+    "example": "Hoy es un buen día.",
+    "translation": "Dnes je dobrý den.",
+    "level": "A1"
+  },
+  {
+    "es": "la noche",
+    "cs": "noc",
+    "type": "podstatné jméno · ženský rod · množné číslo: las noches",
+    "example": "Buenas noches.",
+    "translation": "Dobrou noc.",
+    "level": "A1"
+  },
+  {
+    "es": "comer",
+    "cs": "jíst",
+    "type": "sloveso",
+    "example": "Me gusta comer fruta.",
+    "translation": "Rád/a jím ovoce.",
+    "level": "A1"
+  },
+  {
+    "es": "beber",
+    "cs": "pít",
+    "type": "sloveso",
+    "example": "Quiero beber agua.",
+    "translation": "Chci pít vodu.",
+    "level": "A1"
+  },
+  {
+    "es": "hablar",
+    "cs": "mluvit",
+    "type": "sloveso · -ar",
+    "example": "Hablo checo y estudio español.",
+    "translation": "Mluvím česky a učím se španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "vivir",
+    "cs": "žít / bydlet",
+    "type": "sloveso · -ir",
+    "example": "Vivo en la República Checa.",
+    "translation": "Bydlím v České republice.",
+    "level": "A1"
+  },
+  {
+    "es": "tener",
+    "cs": "mít",
+    "type": "nepravidelné sloveso",
+    "example": "Tengo un hermano.",
+    "translation": "Mám bratra.",
+    "level": "A1"
+  },
+  {
+    "es": "ser",
+    "cs": "být (trvalá vlastnost / identita)",
+    "type": "nepravidelné sloveso",
+    "example": "Soy estudiante.",
+    "translation": "Jsem student.",
+    "level": "A1"
+  },
+  {
+    "es": "estar",
+    "cs": "být (stav / poloha)",
+    "type": "nepravidelné sloveso",
+    "example": "Estoy en casa.",
+    "translation": "Jsem doma.",
+    "level": "A1"
+  },
+  {
+    "es": "querer",
+    "cs": "chtít / mít rád",
+    "type": "sloveso",
+    "example": "Quiero aprender español.",
+    "translation": "Chci se učit španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "grande",
+    "cs": "velký",
+    "type": "přídavné jméno",
+    "example": "La casa es grande.",
+    "translation": "Dům je velký.",
+    "level": "A1"
+  },
+  {
+    "es": "pequeño",
+    "cs": "malý",
+    "type": "přídavné jméno",
+    "example": "El perro es pequeño.",
+    "translation": "Pes je malý.",
+    "level": "A1"
+  },
+  {
+    "es": "bueno",
+    "cs": "dobrý",
+    "type": "přídavné jméno",
+    "example": "Es un buen libro.",
+    "translation": "Je to dobrá kniha.",
+    "level": "A1"
+  },
+  {
+    "es": "nuevo",
+    "cs": "nový",
+    "type": "přídavné jméno",
+    "example": "Tengo un teléfono nuevo.",
+    "translation": "Mám nový telefon.",
+    "level": "A1"
+  },
+  {
+    "es": "hoy",
+    "cs": "dnes",
+    "type": "časové slovo",
+    "example": "Hoy estudio español.",
+    "translation": "Dnes se učím španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "mañana",
+    "cs": "zítra / ráno",
+    "type": "časové slovo",
+    "example": "Hasta mañana.",
+    "translation": "Uvidíme se zítra.",
+    "level": "A1"
+  },
+  {
+    "es": "el hombre",
+    "cs": "muž",
+    "type": "podstatné jméno · mužský rod · množné číslo: los hombres",
+    "example": "El hombre trabaja aquí.",
+    "translation": "Ten muž pracuje tady.",
+    "level": "A1"
+  },
+  {
+    "es": "la mujer",
+    "cs": "žena",
+    "type": "podstatné jméno · ženský rod · množné číslo: las mujeres",
+    "example": "La mujer habla español.",
+    "translation": "Ta žena mluví španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "el niño",
+    "cs": "chlapec / dítě",
+    "type": "podstatné jméno · mužský rod · množné číslo: los niños",
+    "example": "El niño juega en el parque.",
+    "translation": "Chlapec si hraje v parku.",
+    "level": "A1"
+  },
+  {
+    "es": "la niña",
+    "cs": "dívka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las niñas",
+    "example": "La niña lee un cuento.",
+    "translation": "Dívka čte pohádku.",
+    "level": "A1"
+  },
+  {
+    "es": "la madre",
+    "cs": "matka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las madres",
+    "example": "Mi madre está en casa.",
+    "translation": "Moje matka je doma.",
+    "level": "A1"
+  },
+  {
+    "es": "el padre",
+    "cs": "otec",
+    "type": "podstatné jméno · mužský rod · množné číslo: los padres",
+    "example": "Mi padre trabaja mucho.",
+    "translation": "Můj otec hodně pracuje.",
+    "level": "A1"
+  },
+  {
+    "es": "el hermano",
+    "cs": "bratr",
+    "type": "podstatné jméno · mužský rod · množné číslo: los hermanos",
+    "example": "Tengo un hermano.",
+    "translation": "Mám bratra.",
+    "level": "A1"
+  },
+  {
+    "es": "la hermana",
+    "cs": "sestra",
+    "type": "podstatné jméno · ženský rod · množné číslo: las hermanas",
+    "example": "Mi hermana estudia.",
+    "translation": "Moje sestra studuje.",
+    "level": "A1"
+  },
+  {
+    "es": "el hijo",
+    "cs": "syn",
+    "type": "podstatné jméno · mužský rod · množné číslo: los hijos",
+    "example": "Su hijo tiene diez años.",
+    "translation": "Jejich syn má deset let.",
+    "level": "A1"
+  },
+  {
+    "es": "la hija",
+    "cs": "dcera",
+    "type": "podstatné jméno · ženský rod · množné číslo: las hijas",
+    "example": "Su hija vive en Madrid.",
+    "translation": "Jejich dcera žije v Madridu.",
+    "level": "A1"
+  },
+  {
+    "es": "el abuelo",
+    "cs": "dědeček",
+    "type": "podstatné jméno · mužský rod · množné číslo: los abuelos",
+    "example": "Mi abuelo cuenta historias.",
+    "translation": "Můj dědeček vypráví příběhy.",
+    "level": "A1"
+  },
+  {
+    "es": "la abuela",
+    "cs": "babička",
+    "type": "podstatné jméno · ženský rod · množné číslo: las abuelas",
+    "example": "Mi abuela cocina muy bien.",
+    "translation": "Moje babička velmi dobře vaří.",
+    "level": "A1"
+  },
+  {
+    "es": "el profesor",
+    "cs": "učitel",
+    "type": "podstatné jméno · mužský rod · množné číslo: los profesores",
+    "example": "El profesor explica la lección.",
+    "translation": "Učitel vysvětluje lekci.",
+    "level": "A1"
+  },
+  {
+    "es": "la profesora",
+    "cs": "učitelka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las profesoras",
+    "example": "La profesora habla despacio.",
+    "translation": "Učitelka mluví pomalu.",
+    "level": "A1"
+  },
+  {
+    "es": "el estudiante",
+    "cs": "student",
+    "type": "podstatné jméno · mužský rod · množné číslo: los estudiantes",
+    "example": "El estudiante aprende español.",
+    "translation": "Student se učí španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "la estudiante",
+    "cs": "studentka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las estudiantes",
+    "example": "La estudiante tiene un libro.",
+    "translation": "Studentka má knihu.",
+    "level": "A1"
+  },
+  {
+    "es": "la mesa",
+    "cs": "stůl",
+    "type": "podstatné jméno · ženský rod · množné číslo: las mesas",
+    "example": "El libro está sobre la mesa.",
+    "translation": "Kniha je na stole.",
+    "level": "A1"
+  },
+  {
+    "es": "la silla",
+    "cs": "židle",
+    "type": "podstatné jméno · ženský rod · množné číslo: las sillas",
+    "example": "La silla es cómoda.",
+    "translation": "Židle je pohodlná.",
+    "level": "A1"
+  },
+  {
+    "es": "la puerta",
+    "cs": "dveře",
+    "type": "podstatné jméno · ženský rod · množné číslo: las puertas",
+    "example": "La puerta está abierta.",
+    "translation": "Dveře jsou otevřené.",
+    "level": "A1"
+  },
+  {
+    "es": "la ventana",
+    "cs": "okno",
+    "type": "podstatné jméno · ženský rod · množné číslo: las ventanas",
+    "example": "Abro la ventana.",
+    "translation": "Otevírám okno.",
+    "level": "A1"
+  },
+  {
+    "es": "la habitación",
+    "cs": "pokoj",
+    "type": "podstatné jméno · ženský rod · množné číslo: las habitaciones",
+    "example": "Mi habitación es pequeña.",
+    "translation": "Můj pokoj je malý.",
+    "level": "A1"
+  },
+  {
+    "es": "la cocina",
+    "cs": "kuchyně",
+    "type": "podstatné jméno · ženský rod · množné číslo: las cocinas",
+    "example": "La cocina está limpia.",
+    "translation": "Kuchyně je čistá.",
+    "level": "A1"
+  },
+  {
+    "es": "el baño",
+    "cs": "koupelna / toaleta",
+    "type": "podstatné jméno · mužský rod · množné číslo: los baños",
+    "example": "¿Dónde está el baño?",
+    "translation": "Kde je toaleta?",
+    "level": "A1"
+  },
+  {
+    "es": "la ciudad",
+    "cs": "město",
+    "type": "podstatné jméno · ženský rod · množné číslo: las ciudades",
+    "example": "Madrid es una ciudad grande.",
+    "translation": "Madrid je velké město.",
+    "level": "A1"
+  },
+  {
+    "es": "el pueblo",
+    "cs": "vesnice / městečko",
+    "type": "podstatné jméno · mužský rod · množné číslo: los pueblos",
+    "example": "Vivo en un pueblo pequeño.",
+    "translation": "Bydlím v malé vesnici.",
+    "level": "A1"
+  },
+  {
+    "es": "la calle",
+    "cs": "ulice",
+    "type": "podstatné jméno · ženský rod · množné číslo: las calles",
+    "example": "La calle es muy larga.",
+    "translation": "Ulice je velmi dlouhá.",
+    "level": "A1"
+  },
+  {
+    "es": "la tienda",
+    "cs": "obchod",
+    "type": "podstatné jméno · ženský rod · množné číslo: las tiendas",
+    "example": "La tienda abre a las nueve.",
+    "translation": "Obchod otevírá v devět.",
+    "level": "A1"
+  },
+  {
+    "es": "el supermercado",
+    "cs": "supermarket",
+    "type": "podstatné jméno · mužský rod · množné číslo: los supermercados",
+    "example": "Voy al supermercado.",
+    "translation": "Jdu do supermarketu.",
+    "level": "A1"
+  },
+  {
+    "es": "el restaurante",
+    "cs": "restaurace",
+    "type": "podstatné jméno · mužský rod · množné číslo: los restaurantes",
+    "example": "Comemos en un restaurante.",
+    "translation": "Jíme v restauraci.",
+    "level": "A1"
+  },
+  {
+    "es": "la estación",
+    "cs": "stanice / nádraží",
+    "type": "podstatné jméno · ženský rod · množné číslo: las estaciones",
+    "example": "La estación está cerca.",
+    "translation": "Nádraží je blízko.",
+    "level": "A1"
+  },
+  {
+    "es": "el autobús",
+    "cs": "autobus",
+    "type": "podstatné jméno · mužský rod · množné číslo: los autobuses",
+    "example": "El autobús llega tarde.",
+    "translation": "Autobus přijíždí pozdě.",
+    "level": "A1"
+  },
+  {
+    "es": "el tren",
+    "cs": "vlak",
+    "type": "podstatné jméno · mužský rod · množné číslo: los trenes",
+    "example": "El tren sale a las ocho.",
+    "translation": "Vlak odjíždí v osm.",
+    "level": "A1"
+  },
+  {
+    "es": "el coche",
+    "cs": "auto",
+    "type": "podstatné jméno · mužský rod · množné číslo: los coches",
+    "example": "Mi coche es rojo.",
+    "translation": "Moje auto je červené.",
+    "level": "A1"
+  },
+  {
+    "es": "la bicicleta",
+    "cs": "jízdní kolo",
+    "type": "podstatné jméno · ženský rod · množné číslo: las bicicletas",
+    "example": "Voy al trabajo en bicicleta.",
+    "translation": "Jedu do práce na kole.",
+    "level": "A1"
+  },
+  {
+    "es": "el aeropuerto",
+    "cs": "letiště",
+    "type": "podstatné jméno · mužský rod · množné číslo: los aeropuertos",
+    "example": "El aeropuerto está lejos.",
+    "translation": "Letiště je daleko.",
+    "level": "A1"
+  },
+  {
+    "es": "el billete",
+    "cs": "jízdenka / lístek (Španělsko)",
+    "type": "podstatné jméno · mužský rod · množné číslo: los billetes",
+    "example": "Necesito un billete de tren.",
+    "translation": "Potřebuji jízdenku na vlak.",
+    "level": "A1"
+  },
+  {
+    "es": "el dinero",
+    "cs": "peníze",
+    "type": "podstatné jméno · mužský rod · obvykle jednotné číslo",
+    "example": "No tengo mucho dinero.",
+    "translation": "Nemám mnoho peněz.",
+    "level": "A1"
+  },
+  {
+    "es": "el precio",
+    "cs": "cena",
+    "type": "podstatné jméno · mužský rod · množné číslo: los precios",
+    "example": "¿Cuál es el precio?",
+    "translation": "Jaká je cena?",
+    "level": "A1"
+  },
+  {
+    "es": "la comida",
+    "cs": "jídlo / pokrm",
+    "type": "podstatné jméno · ženský rod · množné číslo: las comidas",
+    "example": "La comida está muy buena.",
+    "translation": "Jídlo je velmi dobré.",
+    "level": "A1"
+  },
+  {
+    "es": "el desayuno",
+    "cs": "snídaně",
+    "type": "podstatné jméno · mužský rod · množné číslo: los desayunos",
+    "example": "El desayuno está listo.",
+    "translation": "Snídaně je připravená.",
+    "level": "A1"
+  },
+  {
+    "es": "la cena",
+    "cs": "večeře",
+    "type": "podstatné jméno · ženský rod · množné číslo: las cenas",
+    "example": "La cena es a las ocho.",
+    "translation": "Večeře je v osm.",
+    "level": "A1"
+  },
+  {
+    "es": "el arroz",
+    "cs": "rýže",
+    "type": "podstatné jméno · mužský rod · obvykle jednotné číslo",
+    "example": "Quiero arroz con verduras.",
+    "translation": "Chci rýži se zeleninou.",
+    "level": "A1"
+  },
+  {
+    "es": "el queso",
+    "cs": "sýr",
+    "type": "podstatné jméno · mužský rod · množné číslo: los quesos",
+    "example": "Me gusta el queso.",
+    "translation": "Mám rád/a sýr.",
+    "level": "A1"
+  },
+  {
+    "es": "el huevo",
+    "cs": "vejce",
+    "type": "podstatné jméno · mužský rod · množné číslo: los huevos",
+    "example": "Como un huevo para desayunar.",
+    "translation": "Snídám jedno vejce.",
+    "level": "A1"
+  },
+  {
+    "es": "la fruta",
+    "cs": "ovoce",
+    "type": "podstatné jméno · ženský rod · množné číslo: las frutas",
+    "example": "Como fruta todos los días.",
+    "translation": "Jím ovoce každý den.",
+    "level": "A1"
+  },
+  {
+    "es": "la verdura",
+    "cs": "zelenina",
+    "type": "podstatné jméno · ženský rod · množné číslo: las verduras",
+    "example": "Compro verduras frescas.",
+    "translation": "Kupuji čerstvou zeleninu.",
+    "level": "A1"
+  },
+  {
+    "es": "el pollo",
+    "cs": "kuře / kuřecí maso",
+    "type": "podstatné jméno · mužský rod · množné číslo: los pollos",
+    "example": "Hoy comemos pollo.",
+    "translation": "Dnes jíme kuře.",
+    "level": "A1"
+  },
+  {
+    "es": "el pescado",
+    "cs": "ryba / rybí maso",
+    "type": "podstatné jméno · mužský rod · množné číslo: los pescados",
+    "example": "El pescado está fresco.",
+    "translation": "Ryba je čerstvá.",
+    "level": "A1"
+  },
+  {
+    "es": "la carne",
+    "cs": "maso",
+    "type": "podstatné jméno · ženský rod · obvykle jednotné číslo",
+    "example": "No como carne.",
+    "translation": "Nejím maso.",
+    "level": "A1"
+  },
+  {
+    "es": "el zumo",
+    "cs": "džus (Španělsko)",
+    "type": "podstatné jméno · mužský rod · množné číslo: los zumos",
+    "example": "Quiero un zumo de naranja.",
+    "translation": "Chci pomerančový džus.",
+    "level": "A1"
+  },
+  {
+    "es": "el agua mineral",
+    "cs": "minerální voda",
+    "type": "podstatné jméno · ženský rod · množné číslo: las aguas minerales",
+    "example": "Una botella de agua mineral, por favor.",
+    "translation": "Jednu láhev minerální vody, prosím.",
+    "level": "A1"
+  },
+  {
+    "es": "la naranja",
+    "cs": "pomeranč",
+    "type": "podstatné jméno · ženský rod · množné číslo: las naranjas",
+    "example": "La naranja es dulce.",
+    "translation": "Pomeranč je sladký.",
+    "level": "A1"
+  },
+  {
+    "es": "el plátano",
+    "cs": "banán",
+    "type": "podstatné jméno · mužský rod · množné číslo: los plátanos",
+    "example": "Como un plátano.",
+    "translation": "Jím banán.",
+    "level": "A1"
+  },
+  {
+    "es": "el tomate",
+    "cs": "rajče",
+    "type": "podstatné jméno · mužský rod · množné číslo: los tomates",
+    "example": "El tomate está rojo.",
+    "translation": "Rajče je červené.",
+    "level": "A1"
+  },
+  {
+    "es": "la patata",
+    "cs": "brambora (Španělsko)",
+    "type": "podstatné jméno · ženský rod · množné číslo: las patatas",
+    "example": "Quiero patatas, por favor.",
+    "translation": "Chci brambory, prosím.",
+    "level": "A1"
+  },
+  {
+    "es": "el tiempo",
+    "cs": "čas / počasí",
+    "type": "podstatné jméno · mužský rod · množné číslo: los tiempos",
+    "example": "No tengo tiempo hoy.",
+    "translation": "Dnes nemám čas.",
+    "level": "A1"
+  },
+  {
+    "es": "la semana",
+    "cs": "týden",
+    "type": "podstatné jméno · ženský rod · množné číslo: las semanas",
+    "example": "Trabajo cinco días a la semana.",
+    "translation": "Pracuji pět dní v týdnu.",
+    "level": "A1"
+  },
+  {
+    "es": "el mes",
+    "cs": "měsíc",
+    "type": "podstatné jméno · mužský rod · množné číslo: los meses",
+    "example": "Este mes estudio mucho.",
+    "translation": "Tento měsíc se hodně učím.",
+    "level": "A1"
+  },
+  {
+    "es": "el año",
+    "cs": "rok",
+    "type": "podstatné jméno · mužský rod · množné číslo: los años",
+    "example": "Tengo veinte años.",
+    "translation": "Je mi dvacet let.",
+    "level": "A1"
+  },
+  {
+    "es": "la mañana",
+    "cs": "ráno / dopoledne",
+    "type": "podstatné jméno · ženský rod · množné číslo: las mañanas",
+    "example": "Estudio por la mañana.",
+    "translation": "Učím se ráno.",
+    "level": "A1"
+  },
+  {
+    "es": "la tarde",
+    "cs": "odpoledne / podvečer",
+    "type": "podstatné jméno · ženský rod · množné číslo: las tardes",
+    "example": "Trabajo por la tarde.",
+    "translation": "Pracuji odpoledne.",
+    "level": "A1"
+  },
+  {
+    "es": "ahora",
+    "cs": "teď",
+    "type": "příslovce času",
+    "example": "No puedo hablar ahora.",
+    "translation": "Teď nemohu mluvit.",
+    "level": "A1"
+  },
+  {
+    "es": "después",
+    "cs": "potom / později",
+    "type": "příslovce času",
+    "example": "Después voy a casa.",
+    "translation": "Potom jdu domů.",
+    "level": "A1"
+  },
+  {
+    "es": "siempre",
+    "cs": "vždycky",
+    "type": "příslovce četnosti",
+    "example": "Siempre desayuno en casa.",
+    "translation": "Vždycky snídám doma.",
+    "level": "A1"
+  },
+  {
+    "es": "a veces",
+    "cs": "někdy / občas",
+    "type": "příslovečné spojení",
+    "example": "A veces voy al cine.",
+    "translation": "Někdy chodím do kina.",
+    "level": "A1"
+  },
+  {
+    "es": "nunca",
+    "cs": "nikdy",
+    "type": "příslovce četnosti",
+    "example": "Nunca bebo café por la noche.",
+    "translation": "Nikdy nepiji kávu večer.",
+    "level": "A1"
+  },
+  {
+    "es": "aquí",
+    "cs": "tady",
+    "type": "příslovce místa",
+    "example": "Estoy aquí.",
+    "translation": "Jsem tady.",
+    "level": "A1"
+  },
+  {
+    "es": "allí",
+    "cs": "tam",
+    "type": "příslovce místa",
+    "example": "El libro está allí.",
+    "translation": "Kniha je tam.",
+    "level": "A1"
+  },
+  {
+    "es": "cerca",
+    "cs": "blízko",
+    "type": "příslovce místa",
+    "example": "La escuela está cerca.",
+    "translation": "Škola je blízko.",
+    "level": "A1"
+  },
+  {
+    "es": "lejos",
+    "cs": "daleko",
+    "type": "příslovce místa",
+    "example": "El aeropuerto está lejos.",
+    "translation": "Letiště je daleko.",
+    "level": "A1"
+  },
+  {
+    "es": "gracias por",
+    "cs": "děkuji za",
+    "type": "užitečné spojení",
+    "example": "Gracias por tu ayuda.",
+    "translation": "Děkuji za tvoji pomoc.",
+    "level": "A1"
+  },
+  {
+    "es": "¿Cuánto cuesta?",
+    "cs": "Kolik to stojí?",
+    "type": "užitečná otázka",
+    "example": "¿Cuánto cuesta este libro?",
+    "translation": "Kolik stojí tato kniha?",
+    "level": "A1"
+  },
+  {
+    "es": "¿Dónde está…?",
+    "cs": "Kde je…?",
+    "type": "užitečná otázka",
+    "example": "¿Dónde está la estación?",
+    "translation": "Kde je nádraží?",
+    "level": "A1"
+  },
+  {
+    "es": "No entiendo.",
+    "cs": "Nerozumím.",
+    "type": "užitečná fráze",
+    "example": "Perdón, no entiendo.",
+    "translation": "Promiňte, nerozumím.",
+    "level": "A1"
+  },
+  {
+    "es": "¿Puede repetir?",
+    "cs": "Můžete to zopakovat?",
+    "type": "zdvořilá otázka",
+    "example": "¿Puede repetir, por favor?",
+    "translation": "Můžete to prosím zopakovat?",
+    "level": "A1"
+  },
+  {
+    "es": "estudiar",
+    "cs": "studovat / učit se",
+    "type": "sloveso · -ar",
+    "example": "Estudio español cada día.",
+    "translation": "Každý den se učím španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "trabajar",
+    "cs": "pracovat",
+    "type": "sloveso · -ar",
+    "example": "Trabajo de lunes a viernes.",
+    "translation": "Pracuji od pondělí do pátku.",
+    "level": "A1"
+  },
+  {
+    "es": "comprar",
+    "cs": "kupovat",
+    "type": "sloveso · -ar",
+    "example": "Compro fruta en el mercado.",
+    "translation": "Kupuji ovoce na trhu.",
+    "level": "A1"
+  },
+  {
+    "es": "escuchar",
+    "cs": "poslouchat",
+    "type": "sloveso · -ar",
+    "example": "Escucho música en casa.",
+    "translation": "Doma poslouchám hudbu.",
+    "level": "A1"
+  },
+  {
+    "es": "mirar",
+    "cs": "dívat se",
+    "type": "sloveso · -ar",
+    "example": "Miro una película.",
+    "translation": "Dívám se na film.",
+    "level": "A1"
+  },
+  {
+    "es": "caminar",
+    "cs": "chodit / procházet se",
+    "type": "sloveso · -ar",
+    "example": "Camino al colegio.",
+    "translation": "Chodím pěšky do školy.",
+    "level": "A1"
+  },
+  {
+    "es": "necesitar",
+    "cs": "potřebovat",
+    "type": "sloveso · -ar",
+    "example": "Necesito ayuda.",
+    "translation": "Potřebuji pomoc.",
+    "level": "A1"
+  },
+  {
+    "es": "aprender",
+    "cs": "učit se / naučit se",
+    "type": "sloveso · -er",
+    "example": "Quiero aprender español.",
+    "translation": "Chci se naučit španělsky.",
+    "level": "A1"
+  },
+  {
+    "es": "leer",
+    "cs": "číst",
+    "type": "sloveso · -er",
+    "example": "Leo un libro por la noche.",
+    "translation": "Večer čtu knihu.",
+    "level": "A1"
+  },
+  {
+    "es": "escribir",
+    "cs": "psát",
+    "type": "sloveso · -ir",
+    "example": "Escribo un mensaje.",
+    "translation": "Píšu zprávu.",
+    "level": "A1"
+  },
+  {
+    "es": "abrir",
+    "cs": "otevřít / otevírat",
+    "type": "sloveso · -ir",
+    "example": "Abro la puerta.",
+    "translation": "Otevírám dveře.",
+    "level": "A1"
+  },
+  {
+    "es": "ir",
+    "cs": "jít / jet",
+    "type": "nepravidelné sloveso",
+    "example": "Voy a la escuela en autobús.",
+    "translation": "Jezdím do školy autobusem.",
+    "level": "A1"
+  },
+  {
+    "es": "hacer",
+    "cs": "dělat",
+    "type": "nepravidelné sloveso",
+    "example": "Hago los deberes por la tarde.",
+    "translation": "Odpoledne dělám domácí úkoly.",
+    "level": "A1"
+  },
+  {
+    "es": "poder",
+    "cs": "moci / umět",
+    "type": "nepravidelné sloveso",
+    "example": "¿Puedes ayudarme?",
+    "translation": "Můžeš mi pomoct?",
+    "level": "A1"
+  },
+  {
+    "es": "venir",
+    "cs": "přijít / přijet",
+    "type": "nepravidelné sloveso",
+    "example": "¿Vienes conmigo?",
+    "translation": "Půjdeš se mnou?",
+    "level": "A1"
+  },
+  {
+    "es": "gustar",
+    "cs": "líbit se / chutnat",
+    "type": "sloveso s nepřímým předmětem",
+    "example": "Me gusta la música.",
+    "translation": "Líbí se mi hudba.",
+    "level": "A1"
+  },
+  {
+    "es": "tener que",
+    "cs": "muset",
+    "type": "slovesné spojení + infinitiv",
+    "example": "Tengo que estudiar.",
+    "translation": "Musím se učit.",
+    "level": "A1"
+  },
+  {
+    "es": "alto",
+    "cs": "vysoký",
+    "type": "přídavné jméno · alto/alta · množné číslo altos/altas",
+    "example": "El edificio es alto.",
+    "translation": "Budova je vysoká.",
+    "level": "A1"
+  },
+  {
+    "es": "bajo",
+    "cs": "nízký / malý vzrůstem",
+    "type": "přídavné jméno · bajo/baja · množné číslo bajos/bajas",
+    "example": "La mesa es baja.",
+    "translation": "Stůl je nízký.",
+    "level": "A1"
+  },
+  {
+    "es": "bonito",
+    "cs": "hezký",
+    "type": "přídavné jméno · bonito/bonita · množné číslo bonitos/bonitas",
+    "example": "Es una ciudad bonita.",
+    "translation": "Je to hezké město.",
+    "level": "A1"
+  },
+  {
+    "es": "fácil",
+    "cs": "snadný",
+    "type": "přídavné jméno · stejné pro oba rody · množné číslo fáciles",
+    "example": "El ejercicio es fácil.",
+    "translation": "Cvičení je snadné.",
+    "level": "A1"
+  },
+  {
+    "es": "difícil",
+    "cs": "obtížný",
+    "type": "přídavné jméno · stejné pro oba rody · množné číslo difíciles",
+    "example": "El español no es difícil.",
+    "translation": "Španělština není obtížná.",
+    "level": "A1"
+  },
+  {
+    "es": "caliente",
+    "cs": "horký / teplý",
+    "type": "přídavné jméno · caliente/caliente · množné číslo calientes",
+    "example": "El café está caliente.",
+    "translation": "Káva je horká.",
+    "level": "A1"
+  },
+  {
+    "es": "frío",
+    "cs": "studený",
+    "type": "přídavné jméno · frío/fría · množné číslo fríos/frías",
+    "example": "El agua está fría.",
+    "translation": "Voda je studená.",
+    "level": "A1"
+  },
+  {
+    "es": "rápido",
+    "cs": "rychlý",
+    "type": "přídavné jméno · rápido/rápida · množné číslo rápidos/rápidas",
+    "example": "El tren es rápido.",
+    "translation": "Vlak je rychlý.",
+    "level": "A1"
+  },
+  {
+    "es": "lento",
+    "cs": "pomalý",
+    "type": "přídavné jméno · lento/lenta · množné číslo lentos/lentas",
+    "example": "El autobús es lento.",
+    "translation": "Autobus je pomalý.",
+    "level": "A1"
+  },
+  {
+    "es": "feliz",
+    "cs": "šťastný",
+    "type": "přídavné jméno · feliz/feliz · množné číslo felices",
+    "example": "Estoy feliz hoy.",
+    "translation": "Dnes jsem šťastný/šťastná.",
+    "level": "A1"
+  },
+  {
+    "es": "rojo",
+    "cs": "červený",
+    "type": "přídavné jméno · rojo/roja · množné číslo rojos/rojas",
+    "example": "El coche es rojo.",
+    "translation": "Auto je červené.",
+    "level": "A1"
+  },
+  {
+    "es": "azul",
+    "cs": "modrý",
+    "type": "přídavné jméno · stejné pro oba rody · množné číslo azules",
+    "example": "La mochila es azul.",
+    "translation": "Batoh je modrý.",
+    "level": "A1"
+  },
+  {
+    "es": "blanco",
+    "cs": "bílý",
+    "type": "přídavné jméno · blanco/blanca · množné číslo blancos/blancas",
+    "example": "La camisa es blanca.",
+    "translation": "Košile je bílá.",
+    "level": "A1"
+  },
+  {
+    "es": "negro",
+    "cs": "černý",
+    "type": "přídavné jméno · negro/negra · množné číslo negros/negras",
+    "example": "Los zapatos son negros.",
+    "translation": "Boty jsou černé.",
+    "level": "A1"
+  },
+  {
+    "es": "uno",
+    "cs": "jedna / jeden (číslo 1)",
+    "type": "číslovka",
+    "example": "Tengo un hermano y una hermana.",
+    "translation": "Mám jednoho bratra a jednu sestru.",
+    "level": "A1"
+  },
+  {
+    "es": "dos",
+    "cs": "dva",
+    "type": "číslovka",
+    "example": "Tengo dos libros.",
+    "translation": "Mám dvě knihy.",
+    "level": "A1"
+  },
+  {
+    "es": "tres",
+    "cs": "tři",
+    "type": "číslovka",
+    "example": "Hay tres personas.",
+    "translation": "Jsou tam tři lidé.",
+    "level": "A1"
+  },
+  {
+    "es": "cuatro",
+    "cs": "čtyři",
+    "type": "číslovka",
+    "example": "La clase empieza a las cuatro.",
+    "translation": "Hodina začíná ve čtyři.",
+    "level": "A1"
+  },
+  {
+    "es": "cinco",
+    "cs": "pět",
+    "type": "číslovka",
+    "example": "Tengo cinco euros.",
+    "translation": "Mám pět eur.",
+    "level": "A1"
+  },
+  {
+    "es": "con",
+    "cs": "s / se",
+    "type": "předložka",
+    "example": "Voy con mi amigo.",
+    "translation": "Jdu se svým kamarádem.",
+    "level": "A1"
+  },
+  {
+    "es": "sin",
+    "cs": "bez",
+    "type": "předložka",
+    "example": "Café sin azúcar, por favor.",
+    "translation": "Kávu bez cukru, prosím.",
+    "level": "A1"
+  },
+  {
+    "es": "para",
+    "cs": "pro / k / za účelem",
+    "type": "předložka · význam závisí na kontextu",
+    "example": "Este regalo es para ti.",
+    "translation": "Tento dárek je pro tebe.",
+    "level": "A1"
+  },
+  {
+    "es": "porque",
+    "cs": "protože",
+    "type": "spojka",
+    "example": "Estudio español porque me gusta.",
+    "translation": "Učím se španělsky, protože mě baví.",
+    "level": "A1"
+  },
+  {
+    "es": "pero",
+    "cs": "ale",
+    "type": "spojka",
+    "example": "Quiero ir, pero no puedo.",
+    "translation": "Chci jít, ale nemohu.",
+    "level": "A1"
+  },
+  {
+    "es": "y",
+    "cs": "a",
+    "type": "spojka",
+    "example": "Tengo un perro y un gato.",
+    "translation": "Mám psa a kočku.",
+    "level": "A1"
+  }
+]
 const grammar=[
 {title:"Rod podstatných jmen",body:"Španělská podstatná jména jsou mužského nebo ženského rodu. Koncovky -o a -a jsou užitečná vodítka, nikoli neomylná pravidla. Uč se podstatné jméno vždy společně se členem a všímej si shody přídavných jmen.",examples:["el libro → los libros – mužský rod","la casa → las casas – ženský rod","el problema → los problemas – mužský rod, přestože končí na -a","la mano → las manos – ženský rod, přestože končí na -o"]},
 {title:"Určité a neurčité členy",body:"Určité členy jsou el, la, los, las. Neurčité členy jsou un, una, unos, unas. Člen se shoduje s podstatným jménem v rodě a čísle. Před ženským podstatným jménem začínajícím přízvučným a-/ha- se v jednotném čísle používá el, pokud bezprostředně následuje podstatné jméno: el agua fría; v množném čísle las aguas.",examples:["el perro / un perro – pes","la mesa / una mesa – stůl","los libros / unos libros – knihy","las casas / unas casas – domy","el agua fría – studená voda"]},
