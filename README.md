@@ -7,7 +7,8 @@ Vocabia je především jednoduchá aplikace na učení a opakování španělsk
 
 ## Aktuální funkce
 - mobilní rozhraní se spodní navigací a vlastním maskotem
-- 160 kurátorovaných A1 slov a frází (průběžně rozšiřovaná základní sada)
+- 236 slov a frází včetně tematických lekcí A1–A2 (průběžně rozšiřovaná sada)
+- tematické lekce: okolí, jídlo, domov, denní rutina, škola a práce, zdraví, volný čas, počasí a cestování
 - slovní kartičky s překladem, slovním druhem, rodem a množným číslem, příkladovou větou a českým překladem
 - přehrávání španělské výslovnosti přes systémové hlasy zařízení
 - chytré opakování s intervaly podle toho, zda uživatel slovo zvládl
@@ -26,4 +27,4 @@ Aplikace aktuálně neprovádí přímou synchronizaci s účtem Duolingo. Uživ
 Otevři aplikaci přes HTTPS hosting nebo lokální webový server. Pro instalaci na Androidu otevři web v Chrome a použij nabídku **Instalovat aplikaci / Přidat na plochu**.
 
 ## Jazyková kontrola
-Základní sada obsahuje 160 jedinečných záznamů a prošla redakční a gramatickou kontrolou. U podstatných jmen jsou doplněny údaje o rodu a množném čísle, u přídavných jmen tvary podle rodu a čísla a u vybraných výrazů regionální poznámky. Metodika a referenční zdroje jsou v [VOCABULARY_REVIEW.md](./VOCABULARY_REVIEW.md). Nejde zatím o certifikaci rodilým mluvčím ani úplnou lexikografickou kontrolu každého hesla. Rozřazovací test je orientační, hlasová výslovnost závisí na hlasech zařízení a pokrok se zatím ukládá pouze lokálně. Nejsou implementovány cloudový účet ani synchronizace mezi zařízeními.
+Slovní zásoba byla rozšířena o tematické sady A1–A2. Výběr témat vychází z kurikula Institutu Cervantes. Přehled metodiky a limitů je v [VOCABULARY_REVIEW.md](./VOCABULARY_REVIEW.md). U podstatných jmen jsou doplněny údaje o rodu a množném čísle, u přídavných jmen tvary podle rodu a čísla a u vybraných výrazů regionální poznámky. Metodika a referenční zdroje jsou v [VOCABULARY_REVIEW.md](./VOCABULARY_REVIEW.md). Nejde zatím o certifikaci rodilým mluvčím ani úplnou lexikografickou kontrolu každého hesla. Rozřazovací test je orientační, hlasová výslovnost závisí na hlasech zařízení a pokrok se zatím ukládá pouze lokálně. Nejsou implementovány cloudový účet ani synchronizace mezi zařízeními.
