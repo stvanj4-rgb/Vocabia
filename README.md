@@ -43,7 +43,7 @@ Slovní zásoba byla rozšířena o tematické sady A1–A2. Výběr témat vych
 ## Rozšířená gramatická cesta
 - samostatná položka Gramatika ve spodní navigaci
 - přehledná postupová mapa čtyř úrovní CEFR A1, A2, B1 a B2
-- celkem 40 lekcí, 10 na každé úrovni
+- celkem 46 lekcí, po jednotlivých úrovních
 - nové lekce obsahují vysvětlení, příklady a dvě procvičovací úlohy s vysvětlením správné odpovědi
 - postupné odemykání dalších lekcí a úrovní po zvládnutí předchozí látky
 - opakování lekce při chybě a ukládání dokončených lekcí
