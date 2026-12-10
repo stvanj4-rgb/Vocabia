@@ -25,7 +25,8 @@ const grammar=[
 ];
 const defaults={xp:0,known:[],done:[],daily:0,dailyDate:"",name:"Student",goal:20,streak:0,lastDay:""};
 let state;try{state=Object.assign({},defaults,JSON.parse(localStorage.getItem("vocabia-state")||"{}"));}catch(e){state=Object.assign({},defaults);}
-const todayKey=new Date().toISOString().slice(0,10);if(state.dailyDate!==todayKey){state.daily=0;state.dailyDate=todayKey;}\nlet activeQuestion=null,selected=null,answered=false;
+const todayKey=new Date().toISOString().slice(0,10);if(state.dailyDate!==todayKey){state.daily=0;state.dailyDate=todayKey;}
+let activeQuestion=null,selected=null,answered=false;
 function save(){localStorage.setItem("vocabia-state",JSON.stringify(state));$("#xp").textContent=state.xp;$("#streak").textContent=state.streak;}
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200);}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
