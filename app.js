@@ -275,7 +275,7 @@ const words=[
   {
     "es": "grande",
     "cs": "velký",
-    "type": "přídavné jméno",
+    "type": "přídavné jméno · grande/grande · množné číslo grandes",
     "example": "La casa es grande.",
     "translation": "Dům je velký.",
     "level": "A1"
@@ -283,7 +283,7 @@ const words=[
   {
     "es": "pequeño",
     "cs": "malý",
-    "type": "přídavné jméno",
+    "type": "přídavné jméno · pequeño/pequeña · množné číslo pequeños/pequeñas",
     "example": "El perro es pequeño.",
     "translation": "Pes je malý.",
     "level": "A1"
@@ -291,7 +291,7 @@ const words=[
   {
     "es": "bueno",
     "cs": "dobrý",
-    "type": "přídavné jméno",
+    "type": "přídavné jméno · bueno/buena · množné číslo buenos/buenas · před mužským podstatným jménem v jednotném čísle často buen",
     "example": "Es un buen libro.",
     "translation": "Je to dobrá kniha.",
     "level": "A1"
@@ -299,7 +299,7 @@ const words=[
   {
     "es": "nuevo",
     "cs": "nový",
-    "type": "přídavné jméno",
+    "type": "přídavné jméno · nuevo/nueva · množné číslo nuevos/nuevas",
     "example": "Tengo un teléfono nuevo.",
     "translation": "Mám nový telefon.",
     "level": "A1"
@@ -1310,4 +1310,28 @@ function bind(){document.querySelectorAll("[data-action]").forEach(b=>b.addEvent
 document.querySelectorAll(".nav-btn").forEach(b=>b.addEventListener("click",()=>setTab(b.dataset.tab)));
 $(".brand").addEventListener("click",e=>{e.preventDefault();setTab("home");});
 if("serviceWorker"in navigator&&location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-save();home();
+save();home(),
+  {
+    "es": "el mapa",
+    "cs": "mapa",
+    "type": "podstatné jméno · mužský rod · množné číslo: los mapas",
+    "example": "El mapa está sobre la mesa.",
+    "translation": "Mapa je na stole.",
+    "level": "A1"
+  },
+  {
+    "es": "la mano",
+    "cs": "ruka",
+    "type": "podstatné jméno · ženský rod · množné číslo: las manos",
+    "example": "Levanto la mano.",
+    "translation": "Zvedám ruku.",
+    "level": "A1"
+  },
+  {
+    "es": "la foto",
+    "cs": "fotografie",
+    "type": "podstatné jméno · ženský rod · množné číslo: las fotos",
+    "example": "Esta foto es muy bonita.",
+    "translation": "Tato fotografie je moc hezká.",
+    "level": "A1"
+  };
