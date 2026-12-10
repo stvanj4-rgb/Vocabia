@@ -38,3 +38,12 @@ Slovní zásoba byla rozšířena o tematické sady A1–A2. Výběr témat vych
 - skládání španělských vět z jednotlivých slov
 - gramatická cesta A1–B2: tematicky seřazené lekce s vysvětlením, příklady a kontrolní otázkou; další lekce se odemykají postupně
 - rozšířené chytré opakování zůstává součástí hlavního slovníkového tréninku
+
+
+## Rozšířená gramatická cesta
+- samostatná položka Gramatika ve spodní navigaci
+- přehledná postupová mapa čtyř úrovní CEFR A1, A2, B1 a B2
+- celkem 40 lekcí, 10 na každé úrovni
+- nové lekce obsahují vysvětlení, příklady a dvě procvičovací úlohy s vysvětlením správné odpovědi
+- postupné odemykání dalších lekcí a úrovní po zvládnutí předchozí látky
+- opakování lekce při chybě a ukládání dokončených lekcí
